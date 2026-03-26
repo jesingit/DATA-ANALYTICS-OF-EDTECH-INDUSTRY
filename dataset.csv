@@ -1,0 +1,1001 @@
+id,company,year,price,brand_popularity,churn_rate,learning_hours,course_completion_status,generated_income,customer_acquisition_cost,rating,age,gender
+1,SkillupInc,2022,218.54,96,9.55,94.6,Dropped,3273.81,48.32,4.1,23,Non-binary
+2,SkillupInc,2022,477.82,61,3.15,45.1,Dropped,5680.67,137.65,2.6,52,Female
+3,LearnFast,2024,379.4,65,14.5,40.8,In Progress,5697.58,23.65,4.3,59,Prefer not to say
+4,EdTechPro,2024,319.4,73,10.25,94.0,Dropped,6300.4,129.47,3.8,18,Non-binary
+5,EdTechPro,2023,120.21,68,11.81,69.1,Completed,7765.09,55.94,4.0,63,Female
+6,EdTechPro,2021,120.2,57,4.22,16.0,Dropped,6611.3,17.53,4.1,53,Prefer not to say
+7,SkillupInc,2023,76.14,80,7.32,9.0,In Progress,6402.53,103.71,3.8,29,Non-binary
+8,NextGenEd,2024,439.78,70,7.49,58.6,Dropped,1481.63,42.38,4.0,55,Non-binary
+9,SkillupInc,2023,320.5,66,12.68,93.4,Dropped,4388.77,44.1,4.2,28,Prefer not to say
+10,NextGenEd,2022,368.63,72,2.02,85.2,Completed,3088.5,52.85,4.4,29,Female
+11,BrainBoost,2022,59.26,86,5.91,69.2,In Progress,3388.33,18.92,4.3,59,Non-binary
+12,SkillupInc,2024,486.46,65,14.76,18.2,Dropped,5989.04,34.8,4.7,56,Prefer not to say
+13,SkillupInc,2024,424.6,55,8.17,29.2,Dropped,2795.55,10.72,3.0,24,Non-binary
+14,SkillupInc,2023,145.55,57,6.97,88.2,In Progress,3645.54,72.36,3.5,28,Prefer not to say
+15,EdTechPro,2023,131.82,74,3.56,22.4,Dropped,3133.76,21.8,4.9,53,Non-binary
+16,EdTechPro,2022,132.53,67,14.66,31.5,In Progress,9536.53,105.57,3.5,48,Male
+17,NextGenEd,2021,186.91,74,2.26,17.3,In Progress,9501.99,42.99,2.8,50,Female
+18,NextGenEd,2021,286.14,61,11.58,69.2,Completed,6489.47,142.1,3.8,30,Female
+19,SkillupInc,2024,244.38,64,11.99,94.7,Dropped,9320.7,131.98,2.8,35,Male
+20,NextGenEd,2023,181.05,75,5.17,30.6,In Progress,8072.31,50.52,3.0,58,Prefer not to say
+21,EdTechPro,2021,325.33,90,10.73,50.2,In Progress,6309.53,119.65,5.0,41,Female
+22,NextGenEd,2023,112.77,94,3.21,65.3,In Progress,1057.92,122.45,3.9,26,Prefer not to say
+23,BrainBoost,2020,181.47,75,5.34,99.9,Completed,7952.65,148.12,3.2,48,Non-binary
+24,EdTechPro,2022,214.86,96,12.24,15.0,Dropped,7322.4,93.7,5.0,58,Male
+25,BrainBoost,2023,255.23,81,13.24,52.4,Completed,6537.28,21.48,4.9,27,Prefer not to say
+26,NextGenEd,2023,403.33,59,9.91,41.6,Completed,7843.82,100.56,3.6,19,Prefer not to say
+27,LearnFast,2023,139.85,65,8.59,87.3,In Progress,5616.3,97.5,3.2,55,Female
+28,SkillupInc,2021,281.41,56,4.07,50.2,In Progress,7336.75,99.37,4.6,32,Non-binary
+29,EdTechPro,2023,316.59,66,2.82,15.5,In Progress,9416.55,53.0,4.3,20,Female
+30,BrainBoost,2020,70.9,72,3.53,65.3,In Progress,4382.25,130.36,4.2,60,Non-binary
+31,LearnFast,2021,323.4,75,4.96,78.2,Completed,7373.1,144.33,4.7,48,Female
+32,LearnFast,2024,126.74,70,6.44,5.3,In Progress,5281.19,40.48,4.2,23,Prefer not to say
+33,EdTechPro,2024,79.27,71,6.95,86.6,Dropped,7069.6,22.34,3.2,20,Prefer not to say
+34,EdTechPro,2022,477.0,56,6.5,22.7,Completed,7866.04,37.23,4.2,28,Male
+35,LearnFast,2020,484.53,63,5.11,57.4,In Progress,1409.07,124.88,3.3,32,Prefer not to say
+36,SkillupInc,2023,413.78,64,8.63,44.5,Dropped,6819.4,104.73,4.4,62,Prefer not to say
+37,SkillupInc,2020,187.08,56,12.73,73.4,In Progress,3040.67,99.05,4.0,45,Prefer not to say
+38,BrainBoost,2024,93.95,58,5.64,40.3,Dropped,7030.29,66.25,2.7,27,Prefer not to say
+39,SkillupInc,2023,357.9,97,14.25,87.6,In Progress,5214.97,90.9,3.8,55,Male
+40,LearnFast,2020,248.07,57,13.35,74.4,In Progress,7961.97,53.1,3.4,64,Non-binary
+41,LearnFast,2021,104.92,99,4.1,66.5,Completed,2110.61,76.81,3.3,24,Male
+42,NextGenEd,2023,272.83,72,12.22,80.6,In Progress,6636.9,121.03,4.0,32,Male
+43,LearnFast,2021,65.47,78,9.47,76.6,Dropped,3506.24,147.37,3.3,35,Female
+44,SkillupInc,2020,459.19,67,9.37,8.4,Dropped,8676.84,140.55,4.4,35,Non-binary
+45,BrainBoost,2023,166.45,80,7.08,42.5,Completed,9355.45,140.74,2.7,58,Female
+46,NextGenEd,2022,348.14,79,8.51,93.4,In Progress,9967.58,66.31,4.2,41,Male
+47,SkillupInc,2022,190.27,88,7.16,16.9,Completed,8164.07,75.63,4.5,19,Prefer not to say
+48,BrainBoost,2024,284.03,84,9.02,75.0,In Progress,7783.61,108.79,4.2,57,Non-binary
+49,SkillupInc,2023,296.02,67,10.16,97.6,Completed,2939.51,139.11,3.7,37,Prefer not to say
+50,NextGenEd,2020,133.18,91,10.77,10.0,In Progress,4024.06,29.88,4.9,51,Male
+51,LearnFast,2022,486.31,88,8.92,69.8,In Progress,5191.14,52.59,3.2,60,Male
+52,NextGenEd,2024,398.81,66,11.38,49.5,Completed,7960.43,29.49,2.5,43,Male
+53,LearnFast,2023,472.77,63,3.84,60.0,Completed,9234.69,95.68,3.6,24,Non-binary
+54,NextGenEd,2022,452.67,80,4.76,13.1,Completed,2702.25,52.88,2.6,55,Female
+55,EdTechPro,2023,319.05,73,12.64,9.1,Completed,9301.31,55.66,4.9,47,Female
+56,SkillupInc,2024,464.84,84,6.19,68.4,In Progress,7260.62,19.93,3.0,59,Prefer not to say
+57,SkillupInc,2020,89.82,93,2.3,83.2,In Progress,6496.94,58.97,4.5,22,Non-binary
+58,EdTechPro,2024,138.19,94,4.0,79.3,Dropped,2798.57,130.75,4.4,28,Prefer not to say
+59,LearnFast,2020,70.35,83,4.91,56.7,In Progress,1499.73,42.63,3.0,18,Prefer not to say
+60,SkillupInc,2021,196.4,52,14.45,14.5,Completed,6116.18,107.33,4.1,51,Female
+61,EdTechPro,2022,224.9,86,9.45,70.4,Completed,6863.64,98.15,2.6,18,Non-binary
+62,SkillupInc,2021,172.11,92,14.13,28.0,In Progress,2897.03,130.89,3.7,36,Male
+63,BrainBoost,2020,422.93,89,9.48,91.6,Dropped,6008.11,28.52,2.5,19,Prefer not to say
+64,LearnFast,2023,210.54,75,8.23,84.6,Dropped,8708.44,146.86,4.8,38,Male
+65,BrainBoost,2020,176.42,72,6.08,72.4,In Progress,8515.59,91.57,4.9,37,Non-binary
+66,LearnFast,2020,294.21,93,9.88,95.1,Completed,9346.2,149.37,3.1,40,Prefer not to say
+67,EdTechPro,2023,113.42,88,3.81,8.0,Completed,4292.97,137.61,3.0,38,Male
+68,LearnFast,2021,410.99,64,13.68,74.9,In Progress,3862.45,41.01,4.4,41,Male
+69,LearnFast,2022,83.55,98,12.78,36.4,Dropped,7744.83,17.86,3.1,21,Female
+70,EdTechPro,2020,494.1,53,6.13,91.1,In Progress,4880.01,45.79,4.7,29,Non-binary
+71,LearnFast,2020,397.51,78,14.39,30.3,In Progress,1787.94,83.86,3.9,39,Non-binary
+72,SkillupInc,2022,139.42,71,12.73,73.9,In Progress,3545.21,34.02,3.4,37,Non-binary
+73,NextGenEd,2020,52.48,74,10.66,88.4,In Progress,4767.24,33.44,4.6,35,Prefer not to say
+74,EdTechPro,2022,416.96,62,3.58,9.0,Completed,3632.65,74.76,3.7,18,Female
+75,NextGenEd,2022,368.09,67,8.22,42.8,Completed,3989.85,14.66,4.8,47,Prefer not to say
+76,EdTechPro,2022,378.05,82,8.58,77.4,In Progress,3643.98,27.06,4.8,50,Non-binary
+77,EdTechPro,2023,397.07,65,5.02,48.2,Dropped,1373.49,68.22,2.9,41,Prefer not to say
+78,BrainBoost,2021,83.32,94,3.04,30.4,In Progress,6733.85,18.84,2.5,31,Male
+79,BrainBoost,2021,211.31,91,12.1,25.9,Completed,6375.63,65.55,5.0,53,Prefer not to say
+80,LearnFast,2024,102.14,93,3.59,17.5,Completed,6880.45,76.36,4.8,22,Prefer not to say
+81,NextGenEd,2023,438.4,51,9.73,86.4,Dropped,2730.79,73.18,2.6,28,Non-binary
+82,EdTechPro,2024,330.48,84,14.17,59.7,In Progress,3660.89,131.68,4.6,41,Male
+83,LearnFast,2021,198.9,91,13.39,12.3,Completed,6576.54,84.21,3.6,48,Non-binary
+84,SkillupInc,2021,78.6,83,5.61,41.3,Completed,6396.65,75.52,3.1,30,Male
+85,EdTechPro,2021,189.94,79,13.07,39.9,In Progress,5556.97,67.5,4.7,33,Male
+86,SkillupInc,2020,196.33,62,2.0,22.3,In Progress,4153.72,124.47,3.0,41,Male
+87,LearnFast,2024,378.32,62,2.23,46.4,Dropped,9216.38,135.31,4.9,30,Non-binary
+88,BrainBoost,2023,336.9,67,9.83,36.5,Dropped,4057.93,129.45,3.0,41,Male
+89,LearnFast,2024,449.25,81,6.74,37.5,Dropped,5100.57,104.3,4.0,43,Female
+90,SkillupInc,2021,262.5,81,7.02,75.2,In Progress,7103.02,29.23,3.1,19,Female
+91,EdTechPro,2023,103.82,84,9.34,26.2,In Progress,5887.19,48.76,3.9,33,Female
+92,NextGenEd,2024,370.96,88,4.49,66.0,Dropped,4121.97,16.45,4.2,55,Female
+93,LearnFast,2021,392.35,95,4.75,59.2,Completed,4920.8,140.32,3.0,63,Non-binary
+94,EdTechPro,2021,302.57,78,8.3,59.0,Completed,8150.33,102.51,3.8,18,Prefer not to say
+95,BrainBoost,2023,396.94,98,11.81,68.0,In Progress,3503.16,114.49,3.7,28,Prefer not to say
+96,BrainBoost,2022,272.21,78,10.05,57.1,Completed,2280.3,53.62,2.7,52,Female
+97,BrainBoost,2023,285.23,93,5.87,88.5,In Progress,3818.47,128.39,4.5,60,Prefer not to say
+98,EdTechPro,2022,242.39,65,7.59,69.2,Dropped,8645.81,46.34,3.3,46,Female
+99,LearnFast,2020,61.44,93,4.22,57.0,In Progress,1800.91,10.23,3.9,54,Female
+100,EdTechPro,2023,98.55,96,2.97,83.8,In Progress,9925.26,62.7,3.8,34,Prefer not to say
+101,EdTechPro,2022,64.14,59,12.18,62.6,In Progress,5869.03,89.91,3.8,56,Prefer not to say
+102,NextGenEd,2024,336.38,79,5.45,32.7,Completed,9863.61,77.02,2.8,59,Male
+103,NextGenEd,2021,191.46,74,4.31,24.7,In Progress,9450.97,130.69,3.6,45,Female
+104,LearnFast,2020,278.86,88,10.99,19.5,Completed,5075.32,24.76,3.6,46,Prefer not to say
+105,NextGenEd,2023,458.4,69,10.03,90.4,Dropped,2786.42,87.54,4.3,60,Prefer not to say
+106,BrainBoost,2022,162.18,54,10.23,72.5,Dropped,2483.96,81.82,4.6,20,Prefer not to say
+107,NextGenEd,2024,234.67,50,4.98,94.1,Completed,3159.9,49.4,3.9,27,Male
+108,BrainBoost,2022,390.0,79,5.02,62.3,In Progress,7391.19,125.11,2.7,59,Female
+109,LearnFast,2023,152.96,98,4.87,50.0,Dropped,3456.55,115.4,3.1,31,Female
+110,EdTechPro,2022,84.64,52,4.26,10.7,In Progress,4072.83,112.6,2.9,29,Non-binary
+111,EdTechPro,2023,180.39,94,10.52,68.8,Completed,5039.01,132.67,2.8,64,Male
+112,NextGenEd,2022,122.55,63,13.02,60.3,In Progress,9219.09,111.19,3.4,59,Male
+113,BrainBoost,2021,468.36,79,11.42,99.1,Dropped,2704.54,42.46,3.1,47,Female
+114,SkillupInc,2023,413.65,99,12.3,27.7,In Progress,1045.24,108.78,3.0,49,Non-binary
+115,SkillupInc,2023,335.03,53,7.26,55.4,Dropped,1540.87,53.08,2.6,49,Non-binary
+116,SkillupInc,2020,442.16,67,10.5,66.8,In Progress,9142.9,43.9,2.5,59,Female
+117,EdTechPro,2021,411.65,86,6.61,66.2,Dropped,6827.65,20.22,2.8,49,Prefer not to say
+118,EdTechPro,2023,133.96,74,8.83,58.3,Dropped,3457.37,114.16,2.9,43,Male
+119,BrainBoost,2024,451.65,97,8.26,78.8,Dropped,2594.73,109.54,3.6,18,Non-binary
+120,NextGenEd,2022,292.7,50,4.3,24.5,Completed,3648.4,42.83,3.8,59,Prefer not to say
+121,SkillupInc,2024,413.35,95,7.03,73.9,Completed,2033.17,114.91,2.9,19,Non-binary
+122,BrainBoost,2022,453.24,64,14.53,63.9,Completed,9473.8,138.5,3.6,34,Prefer not to say
+123,BrainBoost,2022,193.1,58,5.23,90.1,In Progress,8057.86,25.12,3.4,47,Prefer not to say
+124,NextGenEd,2020,99.52,64,3.74,85.5,In Progress,5161.52,42.57,3.0,56,Male
+125,BrainBoost,2023,152.57,98,7.44,34.9,In Progress,8784.66,115.04,2.5,24,Non-binary
+126,NextGenEd,2022,242.2,73,12.27,31.2,Dropped,3245.12,48.43,3.7,44,Non-binary
+127,LearnFast,2020,418.11,53,9.57,98.3,In Progress,7454.09,97.45,4.2,26,Prefer not to say
+128,NextGenEd,2024,437.33,61,10.85,55.1,Completed,8705.19,21.36,3.1,39,Female
+129,SkillupInc,2020,53.13,86,4.47,91.1,Completed,4210.92,73.31,2.8,51,Non-binary
+130,SkillupInc,2024,279.84,86,10.05,20.6,Dropped,7817.18,113.47,4.7,63,Male
+131,NextGenEd,2023,237.83,92,6.21,66.1,Dropped,3655.65,106.11,3.2,18,Female
+132,LearnFast,2022,149.95,55,12.85,81.9,In Progress,3689.71,124.11,3.1,26,Non-binary
+133,LearnFast,2021,103.94,88,10.18,95.0,Dropped,1963.51,132.84,4.6,37,Male
+134,SkillupInc,2024,201.93,95,4.59,37.0,Completed,4960.52,118.25,4.5,36,Female
+135,LearnFast,2022,474.31,73,2.84,73.9,Completed,7567.41,104.02,3.6,53,Non-binary
+136,BrainBoost,2021,195.44,60,2.55,56.2,Completed,9461.99,14.44,3.7,57,Male
+137,EdTechPro,2021,283.46,62,6.83,10.8,Completed,6434.17,84.9,3.0,62,Female
+138,BrainBoost,2024,366.36,83,5.46,70.5,Dropped,8768.22,15.28,2.7,21,Non-binary
+139,SkillupInc,2022,213.63,74,10.4,70.6,In Progress,8402.45,123.13,3.9,26,Female
+140,LearnFast,2021,487.3,56,8.49,93.4,In Progress,2560.09,54.9,2.7,58,Prefer not to say
+141,NextGenEd,2020,483.1,53,5.46,52.2,Dropped,5372.36,88.74,3.6,39,Prefer not to say
+142,EdTechPro,2020,163.3,57,3.94,26.9,In Progress,2052.31,49.12,4.9,35,Female
+143,NextGenEd,2022,273.76,69,3.65,9.2,Completed,7139.38,119.55,4.9,29,Prefer not to say
+144,SkillupInc,2023,185.4,78,13.24,44.5,Dropped,9549.1,134.11,3.1,59,Prefer not to say
+145,LearnFast,2020,178.18,94,5.17,33.7,Dropped,2233.81,65.81,4.1,60,Female
+146,NextGenEd,2024,66.6,95,10.47,77.3,Completed,7604.95,130.81,3.7,56,Prefer not to say
+147,NextGenEd,2022,324.3,59,12.54,38.7,In Progress,6690.14,47.39,4.7,26,Female
+148,EdTechPro,2021,276.21,92,9.98,95.2,Dropped,6252.45,84.85,3.2,23,Female
+149,EdTechPro,2020,73.17,83,13.17,96.4,In Progress,4511.08,130.23,2.5,36,Prefer not to say
+150,LearnFast,2022,175.39,75,7.1,64.0,Completed,4196.18,55.62,2.9,64,Non-binary
+151,EdTechPro,2022,458.72,90,14.43,93.2,In Progress,1407.24,143.57,3.4,24,Female
+152,NextGenEd,2023,157.8,98,3.73,77.3,Dropped,2961.18,27.06,3.3,33,Female
+153,NextGenEd,2021,115.2,52,3.33,57.0,Dropped,1136.59,12.56,4.5,22,Non-binary
+154,SkillupInc,2021,270.25,55,10.56,22.1,In Progress,6232.75,136.58,4.2,33,Prefer not to say
+155,NextGenEd,2021,493.54,54,14.26,48.6,Dropped,1952.68,19.61,3.2,18,Male
+156,LearnFast,2024,158.92,54,12.52,58.3,In Progress,8857.17,148.86,3.6,54,Non-binary
+157,BrainBoost,2022,352.46,96,2.99,87.1,Dropped,5708.29,143.2,2.7,56,Male
+158,SkillupInc,2024,392.73,72,5.63,50.7,Dropped,7297.21,29.18,4.7,36,Prefer not to say
+159,SkillupInc,2024,156.94,98,14.09,90.3,Dropped,4697.71,85.26,4.8,54,Female
+160,LearnFast,2022,377.7,58,5.29,69.1,In Progress,6045.22,35.89,4.9,34,Female
+161,LearnFast,2021,215.5,84,12.16,18.0,Dropped,9483.93,69.94,4.7,43,Prefer not to say
+162,EdTechPro,2022,334.54,69,12.73,99.5,Dropped,1744.61,18.6,2.9,39,Prefer not to say
+163,SkillupInc,2023,335.09,98,8.44,55.1,In Progress,3285.44,41.35,2.6,25,Prefer not to say
+164,EdTechPro,2022,291.1,91,7.02,42.2,In Progress,8019.89,60.86,3.9,50,Prefer not to say
+165,NextGenEd,2022,90.63,84,7.85,67.6,Completed,1888.63,71.41,4.8,19,Prefer not to say
+166,SkillupInc,2020,425.89,99,4.95,15.3,In Progress,1680.95,146.85,2.9,47,Prefer not to say
+167,SkillupInc,2023,194.35,67,13.56,65.5,In Progress,4253.87,123.1,2.5,64,Prefer not to say
+168,BrainBoost,2020,133.93,66,7.86,52.3,Dropped,1829.51,113.24,4.5,37,Female
+169,SkillupInc,2021,68.35,73,13.47,43.6,Completed,6265.71,85.19,2.7,35,Male
+170,NextGenEd,2021,315.9,52,3.37,95.5,In Progress,3036.48,127.6,3.5,60,Male
+171,EdTechPro,2023,354.9,81,14.85,54.6,Dropped,9061.28,57.51,4.2,27,Female
+172,EdTechPro,2024,57.46,84,7.76,25.8,In Progress,8051.5,109.25,3.1,41,Non-binary
+173,BrainBoost,2022,280.44,87,2.62,48.6,Dropped,7297.35,149.13,2.7,21,Male
+174,NextGenEd,2020,151.92,62,2.49,92.3,Dropped,6552.5,54.05,4.4,54,Non-binary
+175,EdTechPro,2023,340.33,96,11.7,21.7,Dropped,8771.19,104.36,4.1,21,Female
+176,LearnFast,2020,128.46,74,10.57,25.3,Completed,3007.56,128.2,5.0,30,Non-binary
+177,NextGenEd,2022,360.92,58,12.43,6.2,Dropped,8857.98,138.21,3.4,42,Female
+178,NextGenEd,2024,224.03,53,3.37,6.3,In Progress,8105.43,110.51,2.7,30,Prefer not to say
+179,BrainBoost,2020,471.53,63,2.46,83.8,In Progress,7733.45,49.71,4.3,35,Prefer not to say
+180,EdTechPro,2023,111.88,86,8.61,74.6,Dropped,6051.3,55.68,3.8,41,Male
+181,NextGenEd,2022,203.48,83,7.04,38.7,Dropped,3216.2,12.91,3.0,19,Male
+182,EdTechPro,2022,101.06,60,8.01,71.3,Dropped,4811.93,116.52,4.5,50,Non-binary
+183,LearnFast,2024,466.11,90,14.89,42.5,Completed,8142.14,15.98,3.0,36,Non-binary
+184,BrainBoost,2023,444.8,52,14.62,95.5,Dropped,1286.01,131.05,3.2,26,Male
+185,LearnFast,2022,166.07,77,14.25,96.9,Completed,8038.46,26.61,2.7,45,Prefer not to say
+186,BrainBoost,2020,346.99,78,12.19,42.3,Dropped,3160.64,34.06,3.5,52,Female
+187,NextGenEd,2021,417.75,58,6.61,86.2,In Progress,2298.78,76.71,3.5,56,Prefer not to say
+188,BrainBoost,2023,299.84,52,7.36,78.4,Completed,2041.31,113.3,3.8,27,Male
+189,SkillupInc,2020,288.34,74,9.15,34.4,Dropped,1245.25,29.46,4.3,18,Female
+190,EdTechPro,2024,158.83,83,12.8,27.0,Dropped,5712.28,71.61,4.8,59,Non-binary
+191,EdTechPro,2024,91.9,61,2.89,48.5,Dropped,2964.34,77.6,2.8,38,Male
+192,SkillupInc,2022,453.75,91,7.52,79.2,Dropped,9904.89,39.72,2.6,26,Prefer not to say
+193,LearnFast,2024,455.19,58,3.07,96.2,In Progress,6169.93,26.18,2.5,64,Non-binary
+194,SkillupInc,2021,334.9,64,8.69,77.5,Completed,2240.97,127.1,2.9,32,Non-binary
+195,NextGenEd,2020,202.56,89,13.69,86.2,Dropped,7198.86,80.35,4.1,52,Male
+196,NextGenEd,2023,207.14,74,12.17,62.3,Completed,9079.69,12.01,4.3,22,Prefer not to say
+197,EdTechPro,2022,376.68,54,4.96,84.4,Completed,7706.62,122.42,4.5,58,Male
+198,NextGenEd,2023,453.7,60,14.69,79.5,Dropped,1687.96,147.31,3.1,39,Female
+199,EdTechPro,2020,449.19,83,10.68,40.8,Dropped,9062.96,94.83,3.3,58,Female
+200,SkillupInc,2021,400.94,73,2.14,57.4,Completed,8145.36,80.52,3.7,40,Non-binary
+201,SkillupInc,2020,338.91,64,5.32,81.5,Completed,2424.74,132.98,2.7,24,Prefer not to say
+202,SkillupInc,2020,87.86,87,5.39,9.4,Completed,1466.07,143.35,4.0,40,Female
+203,EdTechPro,2022,122.73,57,2.9,81.8,In Progress,6015.8,115.64,5.0,61,Female
+204,SkillupInc,2023,454.35,54,14.48,21.9,In Progress,2404.32,72.36,3.4,42,Female
+205,SkillupInc,2020,322.89,97,8.22,53.9,In Progress,8511.32,92.91,4.4,44,Female
+206,LearnFast,2020,54.14,75,13.65,81.8,Completed,4225.01,108.13,3.8,58,Male
+207,SkillupInc,2021,95.66,67,6.19,29.1,In Progress,9216.03,37.2,2.8,23,Non-binary
+208,NextGenEd,2024,348.58,55,3.63,28.4,Dropped,6091.19,72.61,4.0,51,Non-binary
+209,EdTechPro,2021,52.28,86,8.17,43.3,Completed,2644.05,126.17,3.2,26,Female
+210,LearnFast,2023,122.36,97,3.48,90.0,In Progress,2256.39,101.66,2.6,50,Non-binary
+211,BrainBoost,2023,296.93,62,8.32,5.0,Dropped,6188.25,67.57,4.1,23,Non-binary
+212,EdTechPro,2022,361.35,77,13.96,90.6,Dropped,7856.95,102.87,4.6,54,Non-binary
+213,NextGenEd,2024,343.38,54,8.77,19.6,In Progress,8033.55,26.55,3.4,48,Non-binary
+214,EdTechPro,2023,150.92,62,10.01,99.1,Dropped,3481.82,66.21,3.5,51,Male
+215,NextGenEd,2024,370.48,66,4.04,95.7,Dropped,2838.22,121.04,4.7,58,Female
+216,NextGenEd,2021,156.76,99,2.57,52.0,Completed,1150.81,40.87,4.5,46,Prefer not to say
+217,BrainBoost,2023,196.43,89,3.44,53.7,Dropped,7112.79,36.03,4.3,31,Male
+218,EdTechPro,2020,385.92,94,9.78,50.7,Completed,1689.11,143.11,3.1,53,Non-binary
+219,BrainBoost,2023,342.33,81,3.24,65.4,Dropped,4786.85,39.39,4.8,53,Female
+220,BrainBoost,2024,432.15,78,6.89,13.6,Completed,6415.14,46.53,2.9,32,Female
+221,EdTechPro,2023,345.93,52,9.15,8.1,Dropped,9433.98,145.75,4.1,25,Female
+222,SkillupInc,2022,305.74,89,7.05,10.5,In Progress,3806.22,112.86,2.6,43,Female
+223,SkillupInc,2020,92.15,83,4.13,47.2,Dropped,3247.95,107.94,4.1,53,Non-binary
+224,BrainBoost,2022,215.47,89,5.56,31.2,In Progress,6887.44,129.41,3.2,38,Female
+225,LearnFast,2021,169.34,76,14.07,64.1,Dropped,6573.15,26.22,3.6,45,Prefer not to say
+226,BrainBoost,2023,159.8,62,10.79,99.3,In Progress,3988.99,108.83,3.4,21,Prefer not to say
+227,BrainBoost,2023,487.85,94,8.45,41.7,In Progress,9352.92,80.52,2.9,33,Female
+228,BrainBoost,2021,226.89,82,2.17,59.5,Completed,8603.76,126.08,4.1,39,Non-binary
+229,SkillupInc,2022,451.42,55,14.9,44.5,In Progress,3015.84,81.14,4.7,29,Prefer not to say
+230,SkillupInc,2020,334.01,73,10.73,85.5,Dropped,3152.28,96.83,4.9,33,Prefer not to say
+231,SkillupInc,2022,407.67,68,6.12,90.7,In Progress,5610.7,76.88,3.0,57,Prefer not to say
+232,BrainBoost,2024,276.19,65,13.43,88.3,Dropped,7962.15,76.94,4.3,55,Male
+233,LearnFast,2022,309.61,89,5.36,97.6,In Progress,1396.36,117.52,4.2,59,Male
+234,SkillupInc,2020,271.63,77,9.07,7.6,Dropped,7240.02,98.0,3.4,54,Prefer not to say
+235,EdTechPro,2023,137.86,82,10.27,84.8,Dropped,6834.12,98.66,2.5,46,Non-binary
+236,EdTechPro,2022,375.1,97,4.87,76.4,Dropped,3083.32,73.04,4.2,35,Non-binary
+237,EdTechPro,2021,176.35,90,14.72,26.7,Dropped,7132.18,84.36,4.9,27,Prefer not to say
+238,NextGenEd,2020,60.94,62,11.73,95.9,Dropped,9461.65,114.4,4.1,59,Prefer not to say
+239,BrainBoost,2023,340.46,92,9.25,19.1,In Progress,1421.07,125.63,3.6,56,Non-binary
+240,EdTechPro,2020,129.7,94,4.35,69.6,Dropped,3876.87,107.52,3.8,35,Male
+241,BrainBoost,2021,473.21,74,2.7,26.4,In Progress,4943.59,139.37,3.0,18,Male
+242,EdTechPro,2024,479.27,91,6.16,46.0,Completed,9093.34,124.85,4.4,56,Prefer not to say
+243,LearnFast,2020,461.69,85,11.79,73.3,Completed,9660.35,88.66,4.4,38,Non-binary
+244,BrainBoost,2020,216.57,76,5.5,58.5,In Progress,4997.04,104.0,2.9,18,Male
+245,EdTechPro,2022,56.96,87,9.01,45.6,Dropped,7750.26,139.68,4.7,32,Prefer not to say
+246,SkillupInc,2021,467.74,56,11.46,36.0,In Progress,5784.95,96.68,3.2,21,Female
+247,BrainBoost,2021,242.68,54,3.4,84.8,Completed,5840.05,125.47,5.0,37,Prefer not to say
+248,NextGenEd,2024,484.99,92,10.91,18.7,In Progress,3502.9,106.43,3.5,27,Female
+249,SkillupInc,2021,483.63,94,3.19,45.9,In Progress,2952.61,87.27,2.9,40,Prefer not to say
+250,SkillupInc,2020,433.85,80,14.55,90.9,Dropped,3592.05,43.86,3.4,58,Non-binary
+251,NextGenEd,2024,182.5,72,8.35,85.4,Completed,6006.95,69.64,3.6,51,Non-binary
+252,SkillupInc,2021,223.29,91,3.96,43.1,Dropped,1262.4,145.48,2.7,63,Non-binary
+253,SkillupInc,2024,433.01,59,6.45,77.5,Dropped,9165.24,102.09,3.9,50,Non-binary
+254,EdTechPro,2021,192.61,81,7.37,83.2,In Progress,2406.55,89.02,4.0,51,Female
+255,EdTechPro,2021,126.27,92,11.86,89.4,In Progress,2980.8,140.61,4.3,56,Prefer not to say
+256,BrainBoost,2022,300.56,79,11.66,56.7,In Progress,5664.49,92.11,2.6,27,Non-binary
+257,BrainBoost,2021,471.27,88,9.96,24.4,In Progress,7391.03,83.65,3.9,37,Male
+258,BrainBoost,2024,363.21,80,3.38,29.3,Dropped,1861.56,116.3,2.6,18,Male
+259,EdTechPro,2020,306.53,67,3.97,33.1,Dropped,3859.25,109.77,4.3,30,Male
+260,BrainBoost,2022,93.73,85,3.22,61.4,In Progress,9718.07,37.04,2.6,18,Prefer not to say
+261,SkillupInc,2021,326.75,51,9.5,8.1,In Progress,3361.09,75.98,4.8,22,Male
+262,EdTechPro,2021,495.52,63,13.4,65.4,Completed,3817.45,76.15,4.3,33,Male
+263,BrainBoost,2024,113.04,62,7.64,39.6,Dropped,8528.49,62.95,3.8,32,Female
+264,SkillupInc,2022,283.25,78,4.09,33.0,Dropped,1451.93,82.42,3.6,45,Prefer not to say
+265,BrainBoost,2021,444.82,61,9.25,88.6,Dropped,5181.52,67.84,2.8,48,Prefer not to say
+266,LearnFast,2020,383.35,88,12.55,48.7,In Progress,4416.55,37.91,3.2,40,Male
+267,BrainBoost,2020,363.66,51,11.64,14.0,In Progress,3849.28,67.73,4.7,62,Prefer not to say
+268,LearnFast,2021,366.12,81,13.46,83.5,In Progress,3571.3,20.12,4.8,60,Female
+269,BrainBoost,2020,211.77,62,5.61,9.5,Completed,1822.37,90.61,2.5,34,Female
+270,NextGenEd,2022,182.12,95,4.52,74.0,In Progress,3833.43,129.51,4.0,51,Non-binary
+271,BrainBoost,2021,414.21,76,13.44,78.5,Completed,1387.47,111.54,4.3,30,Female
+272,EdTechPro,2024,414.55,98,10.55,38.5,In Progress,8028.67,60.46,4.0,31,Non-binary
+273,EdTechPro,2022,440.18,90,6.04,83.4,Dropped,4584.05,22.19,2.7,28,Male
+274,LearnFast,2020,460.96,66,11.65,54.0,Completed,4995.13,38.3,3.0,45,Non-binary
+275,EdTechPro,2021,280.1,89,12.6,49.0,In Progress,9042.35,86.37,3.1,59,Non-binary
+276,SkillupInc,2022,275.68,80,9.99,9.3,In Progress,6922.49,38.99,4.6,49,Male
+277,NextGenEd,2020,409.23,83,10.94,32.6,Dropped,1072.53,86.16,3.7,52,Non-binary
+278,NextGenEd,2021,342.48,73,6.88,93.4,In Progress,9488.57,42.42,3.7,48,Female
+279,SkillupInc,2023,365.89,94,9.0,42.2,Dropped,3134.3,128.85,4.8,34,Male
+280,LearnFast,2024,408.11,84,8.81,56.9,In Progress,1968.53,65.62,4.1,64,Prefer not to say
+281,SkillupInc,2020,450.5,97,13.02,55.5,Completed,7913.15,44.38,4.7,26,Non-binary
+282,SkillupInc,2020,202.1,55,12.92,61.1,Completed,5504.3,123.73,3.6,27,Female
+283,NextGenEd,2023,219.01,68,12.82,10.8,Dropped,4903.94,58.0,2.9,25,Prefer not to say
+284,BrainBoost,2023,92.29,79,2.14,39.4,In Progress,3245.53,25.61,4.8,38,Male
+285,NextGenEd,2022,310.23,56,11.74,73.7,Dropped,5927.24,89.86,3.6,30,Male
+286,NextGenEd,2024,66.17,59,11.86,24.1,Dropped,3469.46,91.42,3.0,22,Male
+287,EdTechPro,2024,259.52,90,10.82,24.3,In Progress,9114.25,110.06,3.3,23,Female
+288,SkillupInc,2020,294.19,81,11.83,6.0,Completed,2936.84,43.63,2.6,47,Prefer not to say
+289,NextGenEd,2023,178.94,83,12.95,46.6,Completed,8959.2,72.13,3.7,48,Male
+290,SkillupInc,2024,315.87,77,8.11,88.9,Dropped,6034.65,49.53,4.6,34,Female
+291,EdTechPro,2021,63.73,64,8.53,9.9,Dropped,8456.39,21.33,4.8,28,Female
+292,SkillupInc,2024,66.81,79,3.62,23.2,Dropped,7415.61,132.73,4.8,37,Prefer not to say
+293,NextGenEd,2020,420.17,86,7.01,34.5,Completed,7270.26,112.04,2.8,26,Male
+294,SkillupInc,2024,212.09,78,10.36,74.5,Completed,3919.11,52.2,3.5,19,Male
+295,EdTechPro,2022,107.18,71,12.15,65.9,Completed,3105.07,93.91,2.6,54,Non-binary
+296,BrainBoost,2023,285.01,53,4.82,44.5,Dropped,2897.98,38.18,4.6,18,Male
+297,SkillupInc,2020,396.5,69,3.79,77.1,Dropped,8714.72,134.63,3.4,21,Prefer not to say
+298,NextGenEd,2020,147.12,81,10.62,62.9,Completed,8383.84,26.09,4.1,53,Female
+299,EdTechPro,2023,330.3,85,2.02,90.1,Dropped,4965.16,10.54,4.3,42,Prefer not to say
+300,NextGenEd,2023,88.41,99,4.32,82.7,Completed,2191.64,80.28,3.6,20,Male
+301,NextGenEd,2023,73.26,53,2.38,29.0,Completed,4440.27,91.64,3.3,26,Female
+302,SkillupInc,2020,289.11,76,4.17,30.8,Completed,6574.09,91.06,4.9,39,Prefer not to say
+303,NextGenEd,2023,293.29,66,4.36,16.9,In Progress,5089.63,17.63,4.9,40,Male
+304,SkillupInc,2023,336.84,61,7.04,37.0,In Progress,8021.7,53.97,3.2,29,Male
+305,BrainBoost,2020,376.74,71,7.23,100.0,Dropped,9978.61,79.89,3.7,27,Male
+306,NextGenEd,2020,489.13,66,13.37,43.5,In Progress,2720.19,40.32,4.9,51,Non-binary
+307,NextGenEd,2022,282.34,59,8.63,25.9,Completed,5136.86,132.17,2.5,60,Non-binary
+308,NextGenEd,2024,195.33,50,11.4,77.4,Dropped,4878.86,22.2,3.5,27,Non-binary
+309,LearnFast,2021,407.83,71,3.35,56.5,Completed,3740.43,78.23,2.8,47,Female
+310,LearnFast,2020,171.87,75,4.93,19.2,Completed,2782.86,106.8,3.8,39,Prefer not to say
+311,EdTechPro,2021,247.54,67,11.14,41.2,Dropped,1591.23,46.65,2.6,23,Female
+312,LearnFast,2022,85.31,99,2.69,44.4,Completed,8984.07,97.39,3.5,19,Female
+313,EdTechPro,2024,61.41,63,8.33,76.6,In Progress,4778.64,126.11,3.1,47,Male
+314,LearnFast,2024,483.19,96,9.79,7.0,Dropped,5472.06,36.65,3.8,19,Male
+315,BrainBoost,2024,426.19,78,9.83,30.6,In Progress,9252.48,138.41,5.0,49,Female
+316,EdTechPro,2022,363.19,61,2.3,54.2,In Progress,7986.61,87.5,4.5,59,Prefer not to say
+317,LearnFast,2023,234.03,85,6.19,30.5,Dropped,2174.51,51.89,4.6,33,Non-binary
+318,BrainBoost,2024,127.98,84,10.27,64.7,Completed,6088.78,70.32,4.1,29,Female
+319,LearnFast,2024,120.4,61,3.94,50.8,In Progress,4980.27,53.71,2.6,18,Female
+320,SkillupInc,2022,162.61,56,11.04,39.4,In Progress,8174.9,111.52,3.0,25,Prefer not to say
+321,SkillupInc,2023,297.15,78,11.7,95.2,In Progress,7518.09,121.48,4.8,30,Prefer not to say
+322,BrainBoost,2024,371.57,60,14.77,65.1,Dropped,7213.65,126.61,3.4,32,Female
+323,NextGenEd,2024,347.09,82,4.73,17.3,Completed,4064.9,148.01,2.8,61,Male
+324,NextGenEd,2023,175.97,55,12.73,58.2,Completed,8244.67,120.78,4.3,25,Male
+325,SkillupInc,2020,479.69,96,8.76,79.2,Dropped,1471.52,94.19,3.2,27,Female
+326,SkillupInc,2020,382.05,64,6.86,72.3,Dropped,2436.62,57.49,3.2,63,Male
+327,NextGenEd,2024,299.46,81,3.59,21.3,Completed,4020.61,86.24,5.0,22,Prefer not to say
+328,EdTechPro,2021,325.27,60,11.56,97.4,Dropped,1691.27,15.75,4.6,36,Non-binary
+329,NextGenEd,2023,238.82,72,5.07,47.6,Dropped,3114.95,114.28,3.5,64,Prefer not to say
+330,LearnFast,2023,161.48,75,6.83,20.1,Dropped,8471.36,72.43,5.0,55,Non-binary
+331,EdTechPro,2021,210.19,83,2.81,22.1,Completed,9534.26,12.8,4.1,28,Female
+332,LearnFast,2023,391.03,95,12.42,14.3,Completed,3741.42,18.75,4.4,60,Female
+333,SkillupInc,2022,56.48,83,11.97,81.3,In Progress,3380.64,64.25,2.6,37,Non-binary
+334,EdTechPro,2023,102.23,78,11.54,16.6,Completed,3519.03,91.68,2.8,37,Male
+335,LearnFast,2023,70.7,53,5.89,16.9,Completed,3499.47,74.99,4.1,38,Female
+336,LearnFast,2023,68.33,66,4.26,85.8,In Progress,1323.37,96.69,4.7,35,Non-binary
+337,EdTechPro,2020,434.96,84,10.29,37.7,In Progress,9342.25,77.24,4.1,27,Male
+338,BrainBoost,2022,366.65,62,8.45,7.9,Completed,2923.28,102.64,2.8,51,Non-binary
+339,NextGenEd,2023,263.38,90,4.32,9.9,Dropped,4780.04,40.68,2.8,43,Female
+340,LearnFast,2022,94.03,88,10.92,18.5,In Progress,1087.18,25.8,4.6,47,Female
+341,NextGenEd,2022,271.23,64,14.88,25.3,Completed,8721.6,93.5,2.8,26,Prefer not to say
+342,NextGenEd,2022,263.06,78,11.71,68.2,Completed,7580.42,77.86,3.8,63,Non-binary
+343,SkillupInc,2021,127.94,78,11.62,19.9,In Progress,9520.8,13.76,2.6,48,Male
+344,NextGenEd,2023,245.23,60,14.35,16.3,Dropped,8034.54,63.27,2.7,59,Female
+345,LearnFast,2020,229.33,81,4.64,77.6,Dropped,3823.36,24.86,4.2,21,Prefer not to say
+346,SkillupInc,2020,327.13,51,9.35,68.8,Completed,3230.86,84.39,4.2,23,Prefer not to say
+347,EdTechPro,2020,335.79,96,14.74,46.4,In Progress,7279.45,65.41,3.4,31,Male
+348,LearnFast,2020,70.39,63,4.15,57.2,In Progress,4277.01,95.84,3.0,21,Female
+349,SkillupInc,2023,218.58,69,11.1,34.6,In Progress,6095.94,122.78,4.5,43,Prefer not to say
+350,SkillupInc,2020,331.64,71,9.62,50.8,Dropped,1056.32,51.95,3.0,64,Male
+351,NextGenEd,2022,276.41,60,9.62,53.1,Dropped,1556.97,144.69,3.9,56,Male
+352,EdTechPro,2021,435.42,76,11.07,41.8,Dropped,5818.31,84.99,4.9,34,Non-binary
+353,LearnFast,2024,346.41,52,14.09,91.1,In Progress,6094.64,96.56,2.9,36,Non-binary
+354,LearnFast,2020,123.32,66,12.17,6.5,Completed,7763.08,105.29,4.9,23,Female
+355,NextGenEd,2024,81.76,93,2.73,79.3,Dropped,2187.69,103.34,3.0,46,Prefer not to say
+356,EdTechPro,2024,339.09,77,13.09,16.8,In Progress,5618.65,81.54,3.9,28,Prefer not to say
+357,LearnFast,2024,61.93,78,4.93,80.8,In Progress,2750.03,70.03,3.4,33,Non-binary
+358,EdTechPro,2022,313.6,70,6.9,63.5,Completed,1838.77,17.53,4.9,47,Female
+359,LearnFast,2020,473.1,96,8.0,85.1,Completed,4694.46,13.09,3.2,42,Prefer not to say
+360,NextGenEd,2023,308.96,65,8.25,14.3,In Progress,2470.03,60.11,3.5,57,Male
+361,BrainBoost,2022,224.68,86,7.66,58.1,Completed,2996.04,56.71,5.0,28,Male
+362,LearnFast,2023,339.48,69,14.19,52.6,Dropped,3857.99,64.28,3.8,24,Male
+363,SkillupInc,2020,256.21,55,11.18,72.1,In Progress,3334.5,29.37,3.8,43,Male
+364,SkillupInc,2022,295.53,68,10.21,55.8,Dropped,1788.32,113.34,3.1,39,Non-binary
+365,BrainBoost,2024,473.66,54,2.65,56.4,In Progress,1809.25,129.98,4.3,42,Female
+366,LearnFast,2022,223.75,52,13.75,45.8,Dropped,2739.24,141.42,2.5,36,Male
+367,SkillupInc,2022,482.54,50,13.82,34.3,Completed,1455.03,78.93,2.6,48,Male
+368,SkillupInc,2020,457.41,87,12.14,50.8,Completed,6638.11,108.12,4.0,43,Prefer not to say
+369,LearnFast,2024,138.11,64,2.09,16.3,Dropped,3585.94,129.78,3.4,59,Non-binary
+370,EdTechPro,2024,81.21,83,2.74,96.3,In Progress,3517.71,68.56,4.9,58,Prefer not to say
+371,LearnFast,2021,95.35,84,4.93,72.9,In Progress,3987.98,53.32,4.8,53,Prefer not to say
+372,EdTechPro,2021,58.2,98,3.71,95.5,Dropped,6965.17,141.14,4.3,40,Prefer not to say
+373,BrainBoost,2023,92.5,74,7.18,26.5,Dropped,8835.7,82.19,4.5,64,Male
+374,NextGenEd,2021,357.35,73,13.99,88.5,Completed,7831.78,79.62,4.2,30,Female
+375,BrainBoost,2020,82.03,61,8.14,81.8,Completed,7547.76,34.98,2.8,42,Non-binary
+376,NextGenEd,2022,193.54,67,2.17,69.3,Dropped,5359.52,25.14,4.4,19,Male
+377,SkillupInc,2024,430.19,64,5.68,64.4,Dropped,7244.25,127.89,3.0,19,Non-binary
+378,SkillupInc,2022,60.47,93,2.58,35.1,In Progress,5974.86,95.98,3.3,33,Male
+379,SkillupInc,2020,416.51,65,2.47,82.6,In Progress,2946.25,55.62,4.5,26,Female
+380,EdTechPro,2022,176.83,76,5.58,52.6,Dropped,2877.3,36.84,3.8,45,Female
+381,NextGenEd,2024,103.17,57,5.58,11.7,In Progress,3667.53,87.77,4.6,30,Non-binary
+382,SkillupInc,2021,363.53,95,12.23,34.7,Completed,9197.22,91.75,3.0,52,Prefer not to say
+383,LearnFast,2023,333.02,74,14.67,93.9,In Progress,5926.73,38.98,4.0,58,Male
+384,NextGenEd,2024,444.86,66,6.83,85.8,Dropped,7605.15,129.2,2.7,30,Non-binary
+385,NextGenEd,2024,380.78,78,7.58,98.3,Completed,4119.03,21.8,4.1,48,Prefer not to say
+386,EdTechPro,2024,411.57,57,12.98,64.7,Completed,4669.44,59.85,4.4,38,Female
+387,BrainBoost,2024,176.92,64,5.49,28.5,Completed,2130.09,105.25,4.0,49,Male
+388,EdTechPro,2020,129.85,76,4.03,20.5,In Progress,2541.65,48.38,3.2,51,Female
+389,SkillupInc,2024,387.78,95,13.09,22.8,In Progress,8446.21,125.87,2.6,25,Male
+390,LearnFast,2022,413.08,99,2.6,6.9,Completed,6263.55,113.58,2.8,58,Prefer not to say
+391,LearnFast,2020,495.73,56,10.06,42.1,Completed,4037.79,120.46,4.1,19,Male
+392,SkillupInc,2021,235.68,52,9.31,23.2,In Progress,8225.66,26.67,4.8,55,Prefer not to say
+393,LearnFast,2022,217.41,78,6.5,44.1,In Progress,3218.68,29.68,3.0,49,Male
+394,EdTechPro,2022,399.39,93,6.1,93.8,Completed,9784.29,50.11,4.3,57,Non-binary
+395,EdTechPro,2022,203.36,73,12.03,45.9,In Progress,4103.36,82.53,4.7,45,Female
+396,SkillupInc,2022,468.84,52,3.12,88.4,In Progress,4035.8,114.72,3.8,54,Male
+397,LearnFast,2020,436.29,69,5.08,62.5,In Progress,3807.21,127.11,4.2,58,Male
+398,NextGenEd,2021,243.05,95,11.52,28.5,In Progress,2099.0,108.61,4.5,18,Female
+399,BrainBoost,2021,387.89,64,9.13,38.8,Dropped,2000.23,140.0,3.2,58,Male
+400,NextGenEd,2024,389.54,74,3.66,13.0,Dropped,6832.95,113.42,3.2,27,Female
+401,EdTechPro,2023,96.41,79,13.47,36.7,Dropped,8876.06,52.88,2.5,21,Prefer not to say
+402,EdTechPro,2020,456.15,63,7.11,69.4,Completed,8114.68,47.11,4.9,52,Non-binary
+403,EdTechPro,2021,277.36,56,12.76,11.9,In Progress,2269.97,107.47,4.8,27,Non-binary
+404,EdTechPro,2020,421.91,66,12.24,24.5,Dropped,5910.24,37.0,4.4,64,Female
+405,BrainBoost,2020,194.02,93,10.12,41.2,In Progress,1950.32,22.98,2.7,28,Non-binary
+406,SkillupInc,2024,452.99,69,8.43,98.3,Dropped,1407.65,84.51,3.6,31,Female
+407,EdTechPro,2021,225.14,85,14.73,79.6,Completed,6907.47,125.03,2.8,55,Non-binary
+408,LearnFast,2023,54.88,58,3.88,74.7,Completed,5816.37,24.19,2.5,29,Male
+409,BrainBoost,2023,457.42,87,11.43,16.0,Dropped,1738.21,120.86,4.0,62,Male
+410,EdTechPro,2023,91.08,97,4.49,79.2,Completed,1314.45,123.62,4.9,34,Non-binary
+411,LearnFast,2022,193.69,71,6.4,79.6,In Progress,9907.81,77.52,4.8,33,Prefer not to say
+412,EdTechPro,2021,477.53,51,6.01,62.1,In Progress,1270.19,18.02,4.2,52,Non-binary
+413,SkillupInc,2022,477.77,73,14.31,99.1,Completed,5000.75,34.44,2.7,19,Male
+414,BrainBoost,2022,308.05,57,14.58,35.9,In Progress,5541.57,109.04,3.2,28,Non-binary
+415,SkillupInc,2022,334.33,60,4.38,94.4,Dropped,2055.52,109.65,3.3,58,Male
+416,BrainBoost,2024,251.8,62,2.29,91.9,Dropped,2521.56,135.77,4.4,20,Prefer not to say
+417,EdTechPro,2024,181.94,66,11.36,6.1,Dropped,4166.25,91.58,4.5,46,Prefer not to say
+418,EdTechPro,2020,197.9,57,7.43,47.8,In Progress,7855.08,27.38,3.5,35,Non-binary
+419,BrainBoost,2020,352.63,70,3.15,97.8,Dropped,5563.74,27.0,3.5,37,Male
+420,LearnFast,2021,388.57,67,10.89,14.8,Completed,6741.12,110.96,2.6,64,Prefer not to say
+421,LearnFast,2021,406.21,79,9.09,57.0,Dropped,9866.57,35.73,3.2,31,Female
+422,EdTechPro,2024,405.33,67,14.75,98.0,In Progress,7912.05,55.97,3.6,51,Non-binary
+423,EdTechPro,2020,91.04,95,4.96,57.8,In Progress,4909.25,78.21,2.8,48,Female
+424,SkillupInc,2020,272.49,96,7.25,23.0,Dropped,5017.98,13.47,3.6,57,Non-binary
+425,EdTechPro,2022,75.9,80,9.05,60.3,Completed,6568.95,44.83,4.6,59,Male
+426,BrainBoost,2023,297.29,87,12.29,24.4,Completed,6988.29,67.1,4.0,35,Male
+427,LearnFast,2023,248.69,81,9.13,54.4,Completed,5506.4,49.15,2.7,47,Female
+428,LearnFast,2023,449.47,60,9.97,12.0,In Progress,6803.75,29.09,3.0,42,Male
+429,SkillupInc,2024,207.91,94,4.94,62.5,Completed,1211.79,111.92,3.7,36,Male
+430,LearnFast,2023,102.68,74,13.01,54.1,In Progress,4866.61,123.84,3.4,25,Male
+431,LearnFast,2023,114.35,82,7.57,75.3,Dropped,3510.44,46.05,3.4,45,Female
+432,NextGenEd,2022,392.68,87,3.83,64.9,Dropped,2162.57,118.42,3.8,25,Male
+433,BrainBoost,2021,328.2,90,10.63,57.2,In Progress,1895.92,63.98,4.0,48,Prefer not to say
+434,NextGenEd,2024,95.51,57,4.81,70.5,In Progress,6428.73,80.94,4.5,20,Non-binary
+435,LearnFast,2020,87.85,60,3.27,18.7,Dropped,5712.4,129.84,3.4,20,Prefer not to say
+436,SkillupInc,2022,365.44,71,13.21,61.6,Dropped,3282.26,114.99,4.5,61,Female
+437,SkillupInc,2023,82.74,73,7.98,21.4,In Progress,5238.55,122.72,3.3,39,Female
+438,LearnFast,2020,419.84,90,11.74,92.9,Dropped,5430.09,29.16,2.6,34,Male
+439,EdTechPro,2022,367.81,66,5.78,11.5,Dropped,2755.08,19.76,3.9,53,Prefer not to say
+440,NextGenEd,2024,86.61,61,12.23,45.9,Completed,6868.84,135.08,4.0,34,Female
+441,LearnFast,2023,88.18,95,3.46,71.1,Completed,8028.27,64.3,4.8,31,Non-binary
+442,SkillupInc,2024,493.99,81,6.63,48.5,Dropped,8123.17,50.3,4.3,26,Female
+443,SkillupInc,2022,218.42,64,14.71,13.7,Dropped,6422.23,111.46,4.8,47,Prefer not to say
+444,NextGenEd,2020,216.79,65,12.32,57.6,Completed,5604.75,127.1,4.8,38,Non-binary
+445,BrainBoost,2021,415.76,71,8.46,66.0,Dropped,1549.06,130.75,4.0,29,Non-binary
+446,LearnFast,2023,476.26,77,6.42,71.9,In Progress,3590.48,54.24,3.8,54,Male
+447,LearnFast,2024,493.7,69,13.34,40.5,Dropped,1839.44,129.31,3.9,49,Non-binary
+448,BrainBoost,2020,389.02,82,9.08,58.5,Dropped,9674.41,15.73,4.9,28,Male
+449,NextGenEd,2020,219.32,59,11.86,47.8,In Progress,2215.72,16.95,4.4,37,Male
+450,NextGenEd,2021,87.58,89,11.8,68.8,Completed,2365.98,97.29,2.8,52,Female
+451,SkillupInc,2022,399.72,81,2.23,60.4,Dropped,9006.19,18.83,4.4,64,Female
+452,BrainBoost,2021,301.28,99,3.64,54.9,Completed,9495.35,55.45,2.9,63,Male
+453,NextGenEd,2021,240.9,82,10.58,28.7,Completed,7892.46,104.19,3.6,28,Prefer not to say
+454,EdTechPro,2022,457.86,51,4.1,5.2,Dropped,1048.64,57.22,3.0,25,Male
+455,LearnFast,2022,100.04,82,5.32,21.5,Dropped,1012.12,35.14,4.2,21,Prefer not to say
+456,SkillupInc,2022,271.68,82,14.31,16.1,Completed,4402.91,49.39,4.7,44,Non-binary
+457,BrainBoost,2020,55.11,90,9.28,47.7,Dropped,2290.56,74.06,3.2,61,Non-binary
+458,SkillupInc,2020,260.9,62,11.76,63.2,Dropped,1165.48,76.55,2.7,57,Non-binary
+459,NextGenEd,2023,75.34,79,9.25,25.2,Completed,5176.6,119.62,3.2,55,Male
+460,NextGenEd,2023,103.47,82,9.18,94.2,Completed,9487.56,115.02,4.2,64,Prefer not to say
+461,EdTechPro,2021,102.89,62,3.22,5.6,In Progress,3914.38,73.95,3.3,47,Male
+462,LearnFast,2021,342.14,75,6.47,78.4,Dropped,6950.27,128.39,3.2,61,Non-binary
+463,BrainBoost,2023,385.72,71,5.67,64.4,In Progress,6870.12,25.99,3.0,44,Female
+464,SkillupInc,2024,312.52,88,7.08,40.5,Completed,3259.72,45.75,3.7,38,Non-binary
+465,LearnFast,2021,482.98,51,12.38,9.8,Dropped,6853.83,125.92,3.2,37,Non-binary
+466,NextGenEd,2024,218.69,87,6.84,64.6,Completed,2911.01,62.92,4.3,21,Female
+467,LearnFast,2024,178.57,88,7.87,41.6,Dropped,2098.07,147.37,2.7,28,Prefer not to say
+468,SkillupInc,2022,440.87,75,7.17,93.9,Dropped,7312.45,75.28,4.2,30,Non-binary
+469,LearnFast,2020,150.62,95,3.21,56.5,In Progress,2020.97,120.87,3.1,26,Prefer not to say
+470,NextGenEd,2023,483.45,99,7.73,94.3,Completed,9972.18,66.32,3.7,21,Female
+471,LearnFast,2020,55.47,64,4.54,25.9,Dropped,2651.07,69.49,3.2,29,Female
+472,BrainBoost,2023,486.45,83,4.43,73.9,In Progress,6347.28,63.6,4.3,26,Female
+473,LearnFast,2020,69.42,91,3.22,63.6,Completed,4702.37,110.67,4.9,30,Male
+474,BrainBoost,2023,451.01,93,6.64,75.2,In Progress,2137.48,86.65,4.8,43,Prefer not to say
+475,LearnFast,2020,287.47,98,11.85,25.4,Completed,1250.6,142.13,4.0,55,Male
+476,NextGenEd,2022,496.83,89,5.59,68.2,Dropped,6604.59,45.12,3.7,59,Female
+477,EdTechPro,2024,83.21,60,6.06,52.3,In Progress,8260.82,24.08,4.5,30,Non-binary
+478,EdTechPro,2023,299.23,52,10.35,75.6,In Progress,8578.14,65.06,4.2,56,Male
+479,BrainBoost,2024,486.19,55,4.55,36.1,Dropped,5344.42,96.34,3.0,45,Non-binary
+480,BrainBoost,2023,285.39,58,13.66,89.6,Completed,7997.1,130.51,4.6,36,Male
+481,EdTechPro,2023,333.23,55,8.76,13.0,Dropped,7055.62,58.47,3.6,41,Prefer not to say
+482,NextGenEd,2022,363.09,58,7.82,81.7,In Progress,7518.29,101.53,3.0,36,Non-binary
+483,NextGenEd,2020,254.54,88,9.25,86.8,Dropped,5433.39,59.03,3.2,30,Male
+484,LearnFast,2023,332.4,80,4.16,82.6,In Progress,6700.71,96.41,3.2,30,Female
+485,BrainBoost,2020,312.94,81,9.98,53.7,Dropped,8249.73,133.87,3.8,45,Female
+486,NextGenEd,2022,455.52,90,6.72,46.6,Completed,4580.96,42.39,3.1,19,Prefer not to say
+487,SkillupInc,2021,70.45,99,13.66,99.6,In Progress,8253.81,66.59,2.8,27,Prefer not to say
+488,LearnFast,2024,176.43,61,4.2,26.8,In Progress,6328.15,149.06,2.8,39,Male
+489,LearnFast,2023,477.69,57,8.59,57.0,Completed,2493.11,131.6,4.0,30,Female
+490,EdTechPro,2022,450.62,57,9.78,68.7,Dropped,1222.16,89.05,4.3,26,Non-binary
+491,BrainBoost,2020,255.05,99,2.43,71.6,Completed,4264.78,82.33,3.3,50,Male
+492,NextGenEd,2023,329.06,77,6.73,24.4,Dropped,5920.27,49.84,2.6,31,Male
+493,NextGenEd,2020,174.82,69,11.52,67.1,Completed,8558.38,82.41,2.8,37,Female
+494,LearnFast,2021,134.65,96,12.66,82.7,Completed,2147.37,128.75,4.8,32,Prefer not to say
+495,BrainBoost,2023,258.66,56,6.07,9.8,In Progress,8201.86,105.92,3.7,49,Non-binary
+496,BrainBoost,2024,209.01,60,12.38,91.6,In Progress,8767.08,50.61,3.6,50,Prefer not to say
+497,BrainBoost,2023,312.65,69,14.58,7.8,Dropped,2356.19,38.2,2.6,34,Male
+498,EdTechPro,2024,84.98,65,13.14,38.8,Completed,8664.35,47.13,4.3,41,Male
+499,NextGenEd,2020,488.48,53,3.53,6.5,Dropped,9923.08,33.77,3.8,47,Female
+500,BrainBoost,2023,493.79,55,11.62,12.3,Completed,7541.55,23.39,3.0,30,Prefer not to say
+501,EdTechPro,2022,364.17,71,6.16,91.6,Completed,8062.93,68.68,2.8,64,Male
+502,SkillupInc,2022,291.24,75,14.85,38.7,In Progress,9949.74,25.86,3.5,33,Male
+503,LearnFast,2021,189.29,52,8.31,45.4,Completed,6449.33,34.07,4.6,19,Prefer not to say
+504,NextGenEd,2022,416.21,90,3.59,25.5,In Progress,3770.98,86.63,4.7,34,Female
+505,NextGenEd,2021,358.13,91,11.43,61.7,In Progress,8537.78,33.04,4.0,49,Female
+506,LearnFast,2020,123.18,63,6.2,61.5,Completed,6530.37,18.94,4.3,60,Non-binary
+507,SkillupInc,2024,459.92,60,14.96,40.4,Completed,6230.76,54.43,2.8,25,Non-binary
+508,EdTechPro,2020,420.14,67,14.74,36.6,Dropped,3282.72,40.84,4.0,20,Non-binary
+509,LearnFast,2024,477.41,61,10.53,89.1,Dropped,7807.01,82.14,4.2,29,Prefer not to say
+510,EdTechPro,2024,376.57,72,3.69,41.4,Dropped,1735.01,24.33,3.0,37,Non-binary
+511,EdTechPro,2021,326.04,61,10.93,51.9,In Progress,9318.58,115.25,4.7,33,Non-binary
+512,EdTechPro,2022,238.21,62,3.21,31.9,In Progress,3932.41,136.87,3.0,31,Prefer not to say
+513,SkillupInc,2022,469.73,74,2.38,79.7,In Progress,2149.97,114.08,3.3,33,Non-binary
+514,SkillupInc,2021,439.73,94,12.7,42.8,In Progress,4981.3,84.6,4.1,60,Female
+515,EdTechPro,2021,70.35,68,4.73,53.8,In Progress,1382.23,130.49,4.1,50,Male
+516,BrainBoost,2020,61.87,95,6.93,29.1,In Progress,7161.64,107.29,4.2,47,Female
+517,NextGenEd,2021,219.41,85,14.65,98.8,Completed,9124.35,11.48,2.8,29,Female
+518,SkillupInc,2022,414.75,94,6.38,32.7,Dropped,8535.37,65.17,4.6,32,Male
+519,BrainBoost,2021,494.27,57,5.85,78.2,Dropped,2146.33,129.13,3.8,35,Female
+520,BrainBoost,2021,117.69,78,13.94,45.6,Dropped,2136.44,58.42,3.7,45,Male
+521,NextGenEd,2024,317.36,81,3.44,24.6,Completed,8320.91,14.93,5.0,40,Female
+522,EdTechPro,2021,221.4,93,11.87,81.0,Dropped,9318.29,114.47,4.4,31,Prefer not to say
+523,BrainBoost,2020,486.46,67,14.84,36.7,In Progress,5146.03,122.29,2.8,47,Prefer not to say
+524,BrainBoost,2021,428.95,55,13.72,87.2,Completed,5490.74,32.48,4.4,50,Non-binary
+525,BrainBoost,2023,427.25,67,10.47,91.9,Completed,3864.36,85.23,2.7,62,Prefer not to say
+526,EdTechPro,2023,260.91,68,6.08,86.7,Dropped,9048.39,36.87,2.6,32,Male
+527,EdTechPro,2024,236.67,71,5.31,8.3,In Progress,6804.13,110.69,3.5,24,Non-binary
+528,SkillupInc,2024,173.03,86,12.65,79.8,Dropped,3594.26,48.02,5.0,32,Female
+529,SkillupInc,2023,75.37,81,13.44,44.1,Completed,3689.05,54.27,2.9,59,Prefer not to say
+530,BrainBoost,2024,439.13,90,8.83,88.0,Dropped,9020.8,128.3,4.2,63,Non-binary
+531,EdTechPro,2024,415.81,52,5.18,65.6,Completed,1122.71,76.69,2.9,55,Prefer not to say
+532,EdTechPro,2022,499.87,77,3.47,84.2,Completed,3904.54,103.77,4.3,63,Non-binary
+533,NextGenEd,2022,498.49,59,3.13,52.4,Completed,5989.21,66.33,3.8,61,Male
+534,BrainBoost,2021,299.94,84,11.35,55.8,In Progress,2333.96,51.72,4.2,28,Male
+535,SkillupInc,2023,396.04,78,7.46,18.7,In Progress,1828.89,97.57,3.0,46,Female
+536,NextGenEd,2020,475.14,64,13.77,79.5,Dropped,8337.49,31.68,4.4,48,Non-binary
+537,EdTechPro,2023,432.34,82,11.62,44.8,Dropped,9049.64,62.22,5.0,42,Male
+538,SkillupInc,2023,161.31,56,4.49,52.5,Dropped,8412.46,39.27,4.2,41,Female
+539,BrainBoost,2022,252.74,61,9.98,79.6,In Progress,9089.09,107.41,3.7,36,Non-binary
+540,EdTechPro,2022,108.12,98,7.66,61.9,Dropped,5978.01,142.19,4.8,19,Female
+541,BrainBoost,2024,479.32,79,9.5,24.1,In Progress,8310.32,149.37,2.5,39,Male
+542,NextGenEd,2020,322.78,70,11.59,61.1,Completed,4456.38,73.04,4.3,37,Female
+543,NextGenEd,2022,152.89,80,12.48,43.7,Completed,6996.41,45.35,4.7,50,Non-binary
+544,NextGenEd,2024,352.27,73,12.97,49.6,In Progress,9899.52,72.0,2.7,25,Prefer not to say
+545,LearnFast,2020,328.16,69,5.3,7.7,In Progress,3031.55,128.62,3.6,42,Male
+546,BrainBoost,2022,211.17,86,2.4,25.0,Completed,4509.1,38.84,3.0,63,Non-binary
+547,NextGenEd,2023,101.1,53,11.61,31.7,In Progress,5320.43,143.29,3.9,26,Non-binary
+548,NextGenEd,2023,352.21,77,3.38,72.7,Completed,2242.14,57.86,4.1,51,Female
+549,BrainBoost,2020,284.14,93,6.09,6.1,Dropped,1729.35,148.01,3.3,40,Male
+550,NextGenEd,2020,397.54,69,2.05,43.8,Completed,8467.51,127.41,3.6,22,Prefer not to say
+551,BrainBoost,2022,284.07,73,10.86,92.8,Completed,9791.15,123.2,3.2,42,Prefer not to say
+552,EdTechPro,2022,433.48,99,4.17,15.6,Dropped,4642.53,54.51,3.4,25,Female
+553,BrainBoost,2020,298.36,98,10.52,54.1,In Progress,1788.85,11.23,2.9,33,Male
+554,BrainBoost,2020,302.42,81,14.89,79.7,Dropped,1592.31,63.5,4.7,62,Prefer not to say
+555,LearnFast,2024,444.49,90,2.94,94.5,Completed,9021.86,52.25,2.5,32,Male
+556,EdTechPro,2024,231.57,85,3.0,75.9,Completed,5174.33,15.24,4.7,18,Female
+557,LearnFast,2024,110.31,83,6.42,73.5,Completed,3880.25,80.75,3.9,39,Male
+558,NextGenEd,2023,62.95,85,13.26,83.5,Completed,5288.15,66.42,3.3,20,Male
+559,BrainBoost,2023,389.81,51,4.8,47.4,Completed,3864.74,98.84,4.3,55,Male
+560,EdTechPro,2024,329.14,64,6.68,81.6,Dropped,5401.32,96.97,3.8,31,Female
+561,LearnFast,2024,366.84,83,2.89,5.8,Completed,8736.01,26.9,3.7,53,Female
+562,BrainBoost,2020,145.83,85,11.92,92.8,In Progress,6330.71,146.78,2.8,35,Female
+563,SkillupInc,2023,111.37,55,7.31,47.1,Dropped,7251.88,36.17,3.5,64,Prefer not to say
+564,LearnFast,2024,56.55,88,11.87,57.6,Dropped,4282.04,72.34,3.1,58,Non-binary
+565,EdTechPro,2021,207.76,91,13.75,29.2,Dropped,7646.55,78.34,2.5,35,Male
+566,LearnFast,2022,315.46,61,5.03,75.5,Completed,6999.55,123.83,3.4,20,Non-binary
+567,LearnFast,2024,226.51,52,12.5,12.3,Completed,2076.06,23.89,2.7,27,Male
+568,LearnFast,2023,246.86,94,2.77,87.9,Dropped,6153.79,70.01,3.1,56,Male
+569,NextGenEd,2024,456.87,67,13.69,83.7,Completed,3310.69,97.99,2.7,64,Male
+570,SkillupInc,2021,206.71,89,10.46,25.5,In Progress,8236.86,40.12,2.8,18,Female
+571,EdTechPro,2020,281.3,70,13.36,81.9,In Progress,4833.44,97.85,3.0,44,Prefer not to say
+572,EdTechPro,2023,402.64,64,2.0,79.7,Completed,9952.16,139.31,5.0,44,Female
+573,EdTechPro,2020,228.44,82,4.2,65.1,Dropped,1832.5,149.65,2.5,28,Male
+574,BrainBoost,2022,329.94,84,7.07,40.5,Completed,8023.13,14.54,4.1,22,Non-binary
+575,EdTechPro,2020,438.06,75,6.93,30.8,Completed,7063.32,42.98,2.9,24,Male
+576,EdTechPro,2024,477.28,57,4.95,27.0,Completed,7907.49,53.44,4.8,36,Male
+577,SkillupInc,2021,116.18,85,6.96,35.3,Dropped,3767.77,65.88,2.7,46,Prefer not to say
+578,BrainBoost,2020,466.96,97,3.68,90.8,In Progress,5428.49,43.92,4.9,32,Male
+579,BrainBoost,2021,271.45,79,7.37,12.4,Completed,8168.58,38.49,4.0,52,Female
+580,LearnFast,2023,166.21,72,12.43,83.7,Dropped,3092.87,143.64,2.5,64,Prefer not to say
+581,NextGenEd,2023,256.61,91,8.23,38.1,Dropped,3034.3,138.59,4.7,54,Prefer not to say
+582,BrainBoost,2024,491.01,93,2.23,54.6,In Progress,5959.46,16.58,3.8,29,Prefer not to say
+583,BrainBoost,2024,271.68,63,7.48,80.5,Dropped,5712.07,57.43,3.2,47,Male
+584,SkillupInc,2024,197.94,63,2.35,89.0,Dropped,3540.36,66.72,4.4,37,Prefer not to say
+585,EdTechPro,2021,335.03,51,14.56,37.8,Dropped,3682.68,43.46,4.8,54,Prefer not to say
+586,BrainBoost,2022,158.07,86,3.66,48.9,In Progress,3500.61,98.04,3.7,20,Female
+587,BrainBoost,2022,84.14,54,11.2,44.4,Completed,7943.61,99.65,3.3,26,Non-binary
+588,NextGenEd,2022,108.0,87,14.65,6.3,In Progress,6867.11,129.07,4.5,58,Female
+589,SkillupInc,2023,107.62,94,12.74,33.1,Completed,8491.75,113.72,4.2,56,Female
+590,NextGenEd,2023,118.36,90,11.09,48.6,Dropped,9779.26,85.96,4.7,43,Non-binary
+591,BrainBoost,2022,112.47,96,12.91,44.1,Dropped,5267.48,101.5,4.2,19,Non-binary
+592,BrainBoost,2024,338.39,63,14.76,73.6,Completed,1600.24,48.36,3.1,40,Prefer not to say
+593,SkillupInc,2020,131.85,88,10.08,41.6,In Progress,1432.83,93.03,4.8,40,Female
+594,LearnFast,2022,205.55,74,9.27,51.5,In Progress,3660.99,78.49,2.8,38,Male
+595,LearnFast,2020,453.55,69,10.17,45.8,In Progress,9392.9,28.67,3.2,33,Female
+596,BrainBoost,2022,263.28,51,8.92,75.4,Completed,5708.92,43.96,3.8,26,Non-binary
+597,BrainBoost,2020,350.4,88,10.26,87.0,Dropped,3446.08,50.84,3.9,30,Prefer not to say
+598,NextGenEd,2024,127.54,55,7.85,55.5,Dropped,4592.5,139.4,2.5,45,Prefer not to say
+599,NextGenEd,2023,136.53,66,4.84,80.0,Dropped,6387.36,42.25,4.5,44,Prefer not to say
+600,NextGenEd,2022,68.39,74,3.56,33.2,Completed,6876.55,50.49,3.4,34,Male
+601,EdTechPro,2022,126.02,77,2.89,56.4,Dropped,2385.28,61.71,3.5,55,Male
+602,BrainBoost,2024,175.37,51,5.42,37.8,Dropped,9793.29,102.92,4.5,53,Non-binary
+603,EdTechPro,2021,129.65,84,2.6,44.3,In Progress,5902.95,26.55,3.4,18,Prefer not to say
+604,LearnFast,2022,89.92,86,9.37,74.6,Dropped,2221.19,143.55,2.6,35,Female
+605,BrainBoost,2020,104.29,54,5.69,88.8,In Progress,9042.72,131.18,2.9,26,Prefer not to say
+606,BrainBoost,2024,257.35,50,12.72,16.5,Completed,1671.75,90.81,4.9,30,Female
+607,SkillupInc,2021,142.85,89,2.97,65.3,In Progress,9169.62,104.37,2.7,57,Female
+608,BrainBoost,2022,213.92,61,4.94,60.3,Dropped,9969.09,12.33,3.4,62,Male
+609,LearnFast,2022,276.54,85,11.49,16.2,Dropped,7303.89,57.45,3.8,32,Prefer not to say
+610,BrainBoost,2023,360.68,94,9.78,25.1,In Progress,7934.02,121.39,3.7,60,Non-binary
+611,EdTechPro,2021,67.69,72,2.84,34.5,Dropped,4035.73,20.85,2.5,61,Prefer not to say
+612,BrainBoost,2024,409.73,96,13.4,20.9,In Progress,9474.19,49.52,3.8,63,Prefer not to say
+613,EdTechPro,2020,332.56,80,13.4,28.2,Dropped,5767.43,91.94,3.5,21,Non-binary
+614,NextGenEd,2022,86.79,60,6.3,30.4,In Progress,7591.5,45.9,4.9,50,Non-binary
+615,NextGenEd,2024,443.11,59,6.43,36.9,In Progress,9316.97,140.76,2.9,41,Prefer not to say
+616,SkillupInc,2023,464.39,52,14.86,76.2,Completed,9776.62,28.35,3.4,53,Non-binary
+617,BrainBoost,2022,77.49,63,10.14,59.3,In Progress,8498.84,121.64,3.5,58,Female
+618,NextGenEd,2021,174.59,65,8.91,98.7,In Progress,3727.16,81.11,3.5,27,Male
+619,NextGenEd,2024,412.79,59,12.9,44.4,Completed,9698.93,115.05,4.2,53,Non-binary
+620,SkillupInc,2020,386.72,78,5.71,76.6,Dropped,6653.08,53.5,3.0,37,Female
+621,SkillupInc,2023,133.03,59,7.58,87.8,In Progress,9375.78,82.03,3.1,58,Male
+622,BrainBoost,2024,144.21,61,5.48,69.5,Completed,7084.95,129.96,4.3,62,Non-binary
+623,EdTechPro,2022,216.71,79,12.26,44.1,Completed,3765.15,75.36,3.8,61,Male
+624,BrainBoost,2020,268.04,90,9.45,76.6,In Progress,4330.22,60.36,3.5,28,Prefer not to say
+625,EdTechPro,2022,328.21,50,10.56,24.3,Dropped,5954.25,85.06,2.9,29,Non-binary
+626,SkillupInc,2022,216.01,54,5.28,36.1,Completed,8110.13,110.43,3.0,35,Female
+627,LearnFast,2021,258.14,69,4.86,56.9,In Progress,3861.84,72.1,2.5,47,Female
+628,BrainBoost,2021,386.36,57,8.35,59.7,Completed,6217.58,141.44,2.7,61,Male
+629,LearnFast,2022,66.51,92,11.59,7.1,Dropped,4110.62,51.29,3.9,54,Female
+630,EdTechPro,2023,163.6,61,8.83,94.8,In Progress,8341.92,76.56,4.7,37,Female
+631,BrainBoost,2021,371.01,50,2.42,71.2,In Progress,5200.55,115.97,3.2,42,Non-binary
+632,LearnFast,2021,452.84,69,13.29,52.1,Dropped,1690.51,106.48,3.3,29,Male
+633,LearnFast,2021,280.25,77,2.84,93.6,Dropped,2494.47,130.91,2.8,38,Female
+634,BrainBoost,2021,289.45,92,14.43,46.7,Completed,1549.94,149.55,3.5,42,Prefer not to say
+635,LearnFast,2020,98.23,86,2.33,98.1,In Progress,5493.73,69.76,2.6,28,Non-binary
+636,BrainBoost,2022,251.34,96,11.03,53.7,Completed,1957.04,25.56,4.8,26,Female
+637,LearnFast,2020,289.68,86,3.07,15.9,In Progress,2027.26,14.26,4.2,42,Female
+638,SkillupInc,2024,159.11,61,13.84,77.7,Completed,9469.43,111.76,5.0,52,Female
+639,BrainBoost,2024,171.16,86,8.04,69.5,In Progress,8853.9,132.36,4.7,49,Non-binary
+640,SkillupInc,2024,219.78,98,3.79,78.4,Dropped,5068.78,40.9,3.7,31,Non-binary
+641,NextGenEd,2020,59.03,98,6.43,95.4,Completed,9872.25,32.18,3.8,18,Male
+642,SkillupInc,2022,194.94,93,4.14,78.8,In Progress,1001.68,18.71,3.0,34,Non-binary
+643,LearnFast,2024,145.15,77,4.22,63.1,In Progress,6525.82,125.18,3.7,42,Female
+644,EdTechPro,2021,197.37,96,14.33,86.4,Completed,6547.85,53.59,4.8,25,Female
+645,SkillupInc,2024,103.89,64,7.79,69.0,Dropped,5116.99,66.24,2.6,22,Prefer not to say
+646,SkillupInc,2023,450.74,55,12.25,43.8,Dropped,4572.53,80.39,4.7,22,Non-binary
+647,SkillupInc,2021,317.12,93,10.31,89.1,Completed,5098.45,127.52,3.4,58,Female
+648,EdTechPro,2021,355.6,69,10.79,26.1,Completed,4734.64,101.12,4.7,52,Prefer not to say
+649,EdTechPro,2021,405.13,99,3.71,72.9,In Progress,7574.43,96.11,4.9,36,Male
+650,SkillupInc,2024,274.3,63,5.04,88.7,In Progress,2218.2,34.59,4.2,40,Male
+651,NextGenEd,2021,89.11,51,12.23,74.5,Dropped,2778.75,81.85,4.2,26,Male
+652,EdTechPro,2023,291.7,58,14.62,71.2,Dropped,2624.66,110.15,3.6,47,Female
+653,EdTechPro,2020,314.08,86,5.41,76.5,Dropped,3362.24,146.26,4.6,33,Female
+654,EdTechPro,2023,385.45,69,5.53,49.2,Completed,5727.33,38.2,4.9,50,Male
+655,BrainBoost,2022,244.25,75,8.15,88.0,Completed,2000.88,11.34,4.4,19,Prefer not to say
+656,SkillupInc,2021,107.41,78,14.79,24.3,Completed,8813.52,20.54,4.1,31,Male
+657,NextGenEd,2023,177.7,50,5.5,17.1,Dropped,3676.25,62.62,4.0,63,Non-binary
+658,EdTechPro,2024,213.39,84,7.29,32.1,Dropped,2462.84,124.88,4.6,18,Female
+659,BrainBoost,2022,340.66,55,13.59,55.5,Dropped,7080.59,11.0,3.9,43,Female
+660,LearnFast,2023,306.85,86,2.04,53.5,Dropped,1342.78,73.94,4.5,42,Non-binary
+661,LearnFast,2021,210.24,54,2.52,83.0,Completed,6579.72,56.09,3.8,33,Female
+662,EdTechPro,2024,493.93,82,9.85,43.4,In Progress,7283.79,17.35,2.7,32,Non-binary
+663,NextGenEd,2021,322.6,98,13.8,51.0,Completed,2934.25,73.03,3.5,43,Male
+664,NextGenEd,2022,156.75,63,5.11,6.3,In Progress,1377.68,45.66,3.6,64,Male
+665,SkillupInc,2023,95.8,61,8.11,43.9,In Progress,4272.81,59.26,2.9,61,Female
+666,EdTechPro,2021,118.79,91,7.86,66.5,Completed,1887.35,108.79,2.8,33,Female
+667,LearnFast,2022,160.68,69,8.15,6.5,Completed,2048.3,83.02,3.8,31,Male
+668,SkillupInc,2024,122.31,99,10.09,31.7,Completed,3288.35,27.45,2.7,46,Non-binary
+669,NextGenEd,2023,133.96,73,8.11,24.8,Dropped,3659.21,144.6,3.3,41,Male
+670,SkillupInc,2023,178.29,92,7.82,9.0,Completed,5769.73,99.03,4.4,64,Non-binary
+671,LearnFast,2022,128.02,83,8.17,50.5,Dropped,7105.53,117.22,4.9,32,Prefer not to say
+672,NextGenEd,2023,453.54,74,9.68,22.3,In Progress,6334.94,21.09,4.3,36,Male
+673,BrainBoost,2024,86.11,99,8.98,75.6,Completed,2335.24,16.59,5.0,25,Non-binary
+674,BrainBoost,2024,286.03,78,13.1,85.6,Dropped,2548.77,12.72,4.2,51,Non-binary
+675,EdTechPro,2023,234.68,88,2.64,56.8,Dropped,8908.92,36.43,3.2,19,Non-binary
+676,SkillupInc,2021,492.07,80,12.83,98.3,Dropped,6025.17,68.02,4.2,44,Female
+677,NextGenEd,2021,100.42,96,12.97,47.8,Completed,8829.44,141.02,4.3,27,Female
+678,EdTechPro,2024,229.04,92,5.7,53.8,In Progress,4343.92,73.99,3.4,52,Prefer not to say
+679,SkillupInc,2021,486.26,99,8.02,99.0,Completed,6529.6,50.64,2.5,40,Prefer not to say
+680,LearnFast,2022,439.48,72,7.7,27.0,Dropped,5712.97,88.67,4.3,25,Non-binary
+681,NextGenEd,2020,417.68,93,4.84,94.5,In Progress,3872.11,25.67,2.6,45,Female
+682,SkillupInc,2023,166.06,87,7.16,9.1,In Progress,5229.24,95.33,4.1,40,Non-binary
+683,NextGenEd,2022,126.9,69,2.58,47.4,In Progress,5522.42,89.58,2.9,21,Female
+684,SkillupInc,2024,350.89,72,5.61,11.7,In Progress,2806.94,120.88,3.9,31,Female
+685,LearnFast,2020,468.22,94,12.62,74.3,Dropped,3835.09,148.14,3.8,59,Prefer not to say
+686,NextGenEd,2024,300.54,65,5.7,62.8,Dropped,8122.69,45.12,2.5,46,Non-binary
+687,BrainBoost,2020,307.23,99,12.64,72.1,In Progress,9242.09,81.35,3.4,18,Non-binary
+688,LearnFast,2022,175.99,91,8.91,40.6,In Progress,4238.15,137.24,4.0,21,Female
+689,SkillupInc,2020,396.27,57,13.44,40.1,In Progress,3762.75,119.93,4.6,49,Female
+690,NextGenEd,2021,134.17,99,9.47,9.3,In Progress,2756.77,78.24,4.7,50,Male
+691,LearnFast,2022,195.66,70,2.39,38.2,Dropped,7106.42,142.35,3.7,43,Prefer not to say
+692,SkillupInc,2023,241.45,50,10.78,93.3,In Progress,3907.9,18.01,4.3,34,Male
+693,BrainBoost,2024,278.42,57,2.58,41.0,In Progress,9889.75,140.34,3.3,56,Female
+694,BrainBoost,2021,159.08,78,7.86,84.0,Completed,3931.16,17.07,3.4,40,Non-binary
+695,SkillupInc,2023,101.68,81,14.08,85.0,Dropped,4547.22,86.62,3.0,49,Female
+696,BrainBoost,2020,324.78,87,4.15,40.5,In Progress,6430.01,134.66,3.9,32,Male
+697,LearnFast,2021,179.88,54,7.07,65.0,In Progress,8215.16,46.78,3.3,30,Prefer not to say
+698,BrainBoost,2023,311.56,96,11.49,14.1,Completed,5225.67,76.11,2.7,19,Female
+699,EdTechPro,2022,119.46,71,13.47,14.8,In Progress,4803.9,55.41,4.2,36,Non-binary
+700,BrainBoost,2020,266.51,96,10.72,9.6,In Progress,9960.74,143.3,4.3,41,Male
+701,EdTechPro,2023,289.67,83,5.36,60.2,In Progress,1094.44,125.31,3.4,62,Female
+702,NextGenEd,2020,73.32,50,10.77,45.5,Completed,9055.59,109.26,2.7,41,Non-binary
+703,LearnFast,2023,201.47,75,5.86,57.1,Dropped,2342.27,92.27,3.6,28,Non-binary
+704,NextGenEd,2024,110.49,92,11.34,54.5,Completed,8073.33,124.88,3.6,39,Female
+705,NextGenEd,2022,78.52,59,14.4,38.3,Dropped,6561.38,64.92,4.2,32,Male
+706,BrainBoost,2021,495.48,79,11.38,69.4,Completed,4076.63,72.66,3.3,27,Non-binary
+707,BrainBoost,2023,195.06,99,13.22,77.1,Completed,8864.87,112.2,4.2,58,Prefer not to say
+708,BrainBoost,2020,414.44,67,2.03,6.4,In Progress,1116.17,60.09,4.7,44,Male
+709,NextGenEd,2022,164.59,66,11.33,24.7,Dropped,3040.22,18.95,3.1,26,Non-binary
+710,LearnFast,2021,356.68,75,12.78,72.8,Dropped,6102.04,20.41,4.9,45,Female
+711,LearnFast,2020,392.1,57,2.53,41.7,Dropped,4163.88,26.15,3.5,18,Female
+712,EdTechPro,2022,318.04,96,13.33,67.9,Dropped,6493.4,131.76,3.2,34,Male
+713,SkillupInc,2020,262.21,89,5.34,38.0,In Progress,1216.99,76.11,3.6,48,Non-binary
+714,LearnFast,2022,235.33,98,10.65,42.1,In Progress,2048.13,109.8,2.7,61,Non-binary
+715,BrainBoost,2021,206.99,61,12.4,20.1,Completed,2143.87,65.01,2.8,27,Male
+716,EdTechPro,2021,468.29,76,10.61,29.5,Completed,2703.55,46.22,3.5,54,Male
+717,BrainBoost,2020,423.78,57,3.2,62.5,In Progress,5133.98,58.61,4.4,46,Male
+718,NextGenEd,2022,484.26,74,9.75,46.2,Completed,7769.16,121.19,4.8,35,Prefer not to say
+719,NextGenEd,2023,105.93,95,9.14,78.6,In Progress,9149.85,97.53,4.2,64,Prefer not to say
+720,BrainBoost,2021,378.89,53,13.7,86.0,Dropped,8518.35,141.27,2.8,55,Prefer not to say
+721,LearnFast,2023,472.25,82,7.26,56.5,Completed,2771.99,105.16,4.2,56,Female
+722,SkillupInc,2023,131.55,50,6.17,77.0,In Progress,4970.35,89.83,4.1,23,Prefer not to say
+723,BrainBoost,2024,79.92,68,11.75,34.2,Dropped,2794.7,95.43,4.5,57,Prefer not to say
+724,LearnFast,2020,383.5,80,7.36,44.4,Dropped,3380.25,141.93,4.6,29,Prefer not to say
+725,EdTechPro,2020,308.51,65,10.4,72.7,Dropped,5531.92,120.35,4.7,31,Non-binary
+726,BrainBoost,2020,428.82,63,10.4,41.7,In Progress,1612.98,13.37,3.5,61,Prefer not to say
+727,EdTechPro,2022,112.9,97,13.54,60.9,In Progress,2963.57,84.78,4.2,27,Male
+728,LearnFast,2021,407.87,54,9.78,22.6,In Progress,9418.4,106.37,3.2,37,Prefer not to say
+729,LearnFast,2021,140.73,90,8.53,62.0,Dropped,5195.05,114.82,5.0,32,Female
+730,LearnFast,2024,123.65,75,3.81,86.8,Dropped,5008.48,39.84,2.9,48,Female
+731,LearnFast,2024,123.92,77,3.5,87.5,Dropped,1131.1,131.4,2.5,24,Prefer not to say
+732,NextGenEd,2024,416.56,51,4.01,73.8,In Progress,3226.6,143.82,2.9,58,Male
+733,LearnFast,2023,349.34,99,4.23,75.8,In Progress,8796.63,43.14,4.4,27,Male
+734,NextGenEd,2020,285.38,55,10.29,58.0,Completed,2481.66,133.57,3.6,27,Non-binary
+735,SkillupInc,2022,211.47,58,11.63,60.5,Dropped,4736.12,23.58,3.6,56,Male
+736,NextGenEd,2021,444.74,82,8.89,17.7,In Progress,1128.98,17.8,4.9,45,Non-binary
+737,EdTechPro,2022,226.6,90,12.78,47.2,Completed,5305.02,28.09,4.8,47,Non-binary
+738,SkillupInc,2020,417.47,74,14.89,47.8,Completed,1189.19,18.08,3.3,54,Male
+739,EdTechPro,2020,247.61,97,12.66,96.1,Dropped,8376.49,128.3,3.0,20,Male
+740,BrainBoost,2021,219.62,62,11.03,46.0,Dropped,8423.68,18.27,4.6,60,Non-binary
+741,BrainBoost,2023,258.21,58,8.92,57.2,In Progress,8089.68,48.03,4.8,32,Female
+742,NextGenEd,2024,185.62,62,7.84,55.7,Completed,3550.28,24.53,3.9,38,Prefer not to say
+743,EdTechPro,2023,386.42,80,3.1,65.5,Dropped,8535.13,51.36,4.1,54,Female
+744,BrainBoost,2020,276.22,90,7.19,76.1,Dropped,5886.98,22.68,3.1,29,Male
+745,BrainBoost,2020,154.5,60,13.83,26.4,Completed,4364.27,103.52,4.5,21,Male
+746,BrainBoost,2023,454.81,53,12.5,55.2,Dropped,6627.97,28.67,4.1,64,Non-binary
+747,SkillupInc,2024,222.75,83,4.81,83.5,Completed,1111.07,129.26,3.8,26,Prefer not to say
+748,SkillupInc,2024,294.6,87,8.07,49.0,Completed,2286.65,124.41,2.7,56,Male
+749,LearnFast,2020,457.91,95,12.62,31.5,Dropped,7680.64,11.91,4.8,59,Prefer not to say
+750,EdTechPro,2024,330.91,53,2.88,67.2,Completed,3197.45,135.4,4.0,45,Female
+751,BrainBoost,2024,102.6,87,7.04,83.3,Completed,6382.08,14.05,3.0,40,Prefer not to say
+752,EdTechPro,2021,472.92,68,13.07,11.0,In Progress,4465.92,43.55,4.0,62,Female
+753,LearnFast,2021,332.47,55,7.25,78.8,Completed,8693.25,14.53,4.2,57,Male
+754,NextGenEd,2022,200.71,83,3.01,83.1,Dropped,9571.74,57.02,3.8,61,Male
+755,LearnFast,2023,112.67,67,9.05,48.8,Completed,8952.08,81.94,4.3,39,Non-binary
+756,BrainBoost,2020,407.31,62,13.2,98.4,Completed,3435.58,121.53,4.0,41,Female
+757,NextGenEd,2024,329.03,90,9.67,79.7,Dropped,2747.47,57.32,4.9,43,Female
+758,NextGenEd,2022,290.06,72,4.94,78.5,Completed,5269.91,108.77,2.6,47,Prefer not to say
+759,LearnFast,2021,452.25,68,7.0,76.0,Completed,1066.01,36.25,2.8,50,Non-binary
+760,BrainBoost,2024,404.87,94,7.85,19.3,Completed,1232.28,115.08,2.9,33,Non-binary
+761,NextGenEd,2023,118.25,60,9.53,25.6,Dropped,5979.62,43.04,4.2,39,Non-binary
+762,LearnFast,2021,190.27,50,11.87,49.1,In Progress,5684.04,30.1,4.1,60,Female
+763,LearnFast,2020,161.82,73,3.29,30.1,In Progress,9951.24,35.96,4.7,35,Male
+764,BrainBoost,2024,384.78,56,13.57,44.4,Completed,2816.58,35.49,4.3,24,Male
+765,LearnFast,2022,65.09,74,2.16,89.4,Dropped,3322.94,81.8,3.8,43,Prefer not to say
+766,LearnFast,2020,306.45,70,6.81,83.3,Dropped,2021.87,128.27,5.0,25,Prefer not to say
+767,LearnFast,2024,393.11,64,2.36,64.9,Dropped,9257.89,21.14,3.2,23,Female
+768,EdTechPro,2024,444.54,50,7.11,86.5,Dropped,8000.3,108.97,4.6,47,Male
+769,SkillupInc,2024,203.94,61,8.84,79.5,In Progress,8401.05,101.61,3.6,56,Non-binary
+770,EdTechPro,2024,419.57,56,8.65,45.8,Dropped,9124.87,132.15,4.1,40,Male
+771,LearnFast,2024,99.78,64,4.15,24.1,In Progress,5724.1,44.18,4.3,49,Prefer not to say
+772,SkillupInc,2020,430.9,70,10.39,53.8,Completed,5060.74,73.02,4.1,39,Male
+773,NextGenEd,2023,107.37,68,2.58,74.9,Completed,3973.52,139.62,2.9,59,Non-binary
+774,EdTechPro,2023,228.78,78,11.9,46.5,Dropped,6302.93,102.4,3.6,60,Prefer not to say
+775,EdTechPro,2020,408.78,74,14.31,68.3,Dropped,5088.51,64.43,3.9,62,Female
+776,EdTechPro,2023,117.46,82,6.42,14.0,In Progress,5064.09,28.4,4.6,26,Male
+777,BrainBoost,2022,153.16,98,8.72,76.1,Completed,9432.35,46.75,3.6,48,Male
+778,LearnFast,2022,375.01,81,6.93,82.2,Completed,9856.28,91.37,4.8,24,Female
+779,NextGenEd,2020,374.02,98,2.09,72.1,Dropped,8168.36,110.54,3.6,26,Female
+780,NextGenEd,2022,338.52,84,7.02,96.9,Dropped,7810.82,27.42,3.9,30,Non-binary
+781,NextGenEd,2020,362.28,93,12.29,83.5,In Progress,7125.02,93.94,4.5,20,Male
+782,LearnFast,2022,294.23,87,9.75,90.8,Dropped,2494.67,87.05,4.0,52,Prefer not to say
+783,SkillupInc,2021,163.31,75,3.32,93.7,In Progress,1531.95,81.95,4.9,50,Male
+784,EdTechPro,2020,205.56,60,13.01,81.1,Completed,7216.54,106.62,4.2,38,Non-binary
+785,LearnFast,2024,131.72,84,8.9,69.1,Dropped,7559.08,127.24,3.8,48,Prefer not to say
+786,EdTechPro,2022,458.8,57,12.94,5.5,Dropped,1422.76,55.22,2.6,51,Prefer not to say
+787,LearnFast,2021,312.53,95,9.54,49.3,Dropped,9352.47,134.46,3.5,49,Prefer not to say
+788,EdTechPro,2020,230.38,63,9.28,59.3,In Progress,1820.27,32.49,3.2,52,Non-binary
+789,LearnFast,2022,257.9,59,3.37,33.9,Completed,3573.1,34.22,4.4,32,Male
+790,SkillupInc,2024,476.28,51,4.18,35.2,Completed,7051.51,47.35,3.0,49,Prefer not to say
+791,NextGenEd,2022,119.01,95,14.64,96.3,Completed,2528.85,26.73,3.0,23,Female
+792,EdTechPro,2021,313.8,58,4.97,89.7,Dropped,1498.74,42.24,3.0,62,Non-binary
+793,LearnFast,2023,277.65,52,14.71,85.7,Completed,3980.32,24.9,2.8,38,Prefer not to say
+794,SkillupInc,2023,325.15,70,8.91,43.6,Completed,7893.74,125.05,3.3,50,Non-binary
+795,SkillupInc,2021,58.15,75,3.77,6.3,Completed,4723.11,29.46,4.7,49,Female
+796,NextGenEd,2021,442.46,57,3.29,12.6,Dropped,6876.76,114.62,4.4,36,Prefer not to say
+797,LearnFast,2020,469.45,97,4.72,34.7,Dropped,6216.57,16.71,4.3,50,Male
+798,EdTechPro,2023,304.31,51,14.03,6.5,In Progress,1199.97,142.79,4.5,45,Non-binary
+799,BrainBoost,2020,363.49,55,7.38,6.6,In Progress,9896.86,109.56,3.2,48,Prefer not to say
+800,SkillupInc,2022,465.12,77,7.14,92.1,In Progress,1372.85,10.95,4.7,38,Prefer not to say
+801,SkillupInc,2021,368.26,78,6.07,72.1,In Progress,9710.22,116.94,2.8,51,Non-binary
+802,NextGenEd,2020,118.64,75,3.91,34.4,Completed,5948.78,81.97,3.3,32,Female
+803,LearnFast,2021,309.33,74,8.34,17.6,In Progress,9668.43,119.11,4.0,31,Non-binary
+804,BrainBoost,2020,323.02,61,3.69,53.6,In Progress,2032.78,83.15,2.8,36,Male
+805,BrainBoost,2022,240.86,54,12.86,5.5,In Progress,5413.68,99.74,4.3,60,Female
+806,BrainBoost,2022,381.4,83,6.82,94.1,Dropped,2525.54,120.09,3.5,32,Male
+807,LearnFast,2024,470.47,97,6.87,44.4,Completed,1458.77,66.72,4.5,23,Male
+808,EdTechPro,2023,466.51,86,8.16,43.2,Dropped,6557.76,10.38,3.7,26,Non-binary
+809,SkillupInc,2024,252.88,64,7.77,42.1,Completed,2870.05,128.99,3.0,54,Prefer not to say
+810,LearnFast,2023,100.96,93,14.93,11.6,In Progress,6289.27,63.32,4.3,37,Female
+811,BrainBoost,2022,493.18,85,9.09,65.6,Dropped,2011.28,79.45,3.1,51,Male
+812,SkillupInc,2020,427.5,64,3.15,74.6,Completed,3987.88,11.09,3.7,55,Prefer not to say
+813,SkillupInc,2021,106.1,92,9.89,69.2,Dropped,8034.69,78.89,2.7,43,Prefer not to say
+814,BrainBoost,2022,464.38,97,3.97,18.2,Dropped,4933.46,148.11,4.0,35,Prefer not to say
+815,BrainBoost,2022,441.45,72,2.4,60.0,Completed,6649.71,48.96,4.2,45,Female
+816,SkillupInc,2020,283.48,55,14.62,59.1,Completed,6827.12,65.36,3.4,26,Prefer not to say
+817,NextGenEd,2022,316.07,95,12.06,87.5,In Progress,8593.8,106.21,4.9,49,Non-binary
+818,SkillupInc,2022,229.55,99,14.74,41.0,In Progress,3924.31,124.07,4.7,23,Male
+819,EdTechPro,2020,74.64,93,8.21,40.3,In Progress,7185.66,68.43,4.3,31,Prefer not to say
+820,EdTechPro,2022,200.84,92,8.92,63.8,Dropped,9654.54,53.35,4.3,45,Male
+821,NextGenEd,2023,411.28,94,4.19,65.1,In Progress,7572.19,141.3,3.1,41,Female
+822,LearnFast,2023,52.08,70,5.21,49.6,Completed,5408.83,104.8,4.1,30,Male
+823,SkillupInc,2023,200.07,72,12.9,47.1,Dropped,6676.46,26.66,3.0,60,Prefer not to say
+824,EdTechPro,2023,229.18,92,6.63,51.9,Completed,7657.15,19.65,2.9,29,Female
+825,SkillupInc,2022,291.83,65,12.75,86.8,Dropped,6510.48,77.7,5.0,36,Female
+826,NextGenEd,2021,463.94,96,11.22,48.8,Completed,1150.08,40.81,4.1,38,Female
+827,BrainBoost,2023,205.86,64,4.3,94.3,Completed,2752.96,45.56,3.6,44,Female
+828,NextGenEd,2023,206.13,74,8.6,52.9,In Progress,8294.21,132.88,3.2,36,Female
+829,NextGenEd,2022,381.88,85,10.81,95.2,In Progress,3453.86,22.54,4.0,41,Male
+830,NextGenEd,2024,253.5,60,5.06,84.1,Dropped,7584.06,110.15,2.6,43,Prefer not to say
+831,EdTechPro,2022,151.07,64,12.8,39.4,In Progress,4349.08,47.96,2.7,62,Male
+832,NextGenEd,2020,253.6,53,9.08,87.0,Dropped,5696.96,116.45,2.6,45,Prefer not to say
+833,BrainBoost,2023,113.39,70,4.15,15.5,Completed,1611.76,111.14,3.7,63,Female
+834,BrainBoost,2020,129.37,62,9.58,92.9,Dropped,2631.03,11.03,4.0,35,Female
+835,BrainBoost,2023,274.27,71,15.0,65.0,Completed,9614.77,81.28,2.7,61,Non-binary
+836,LearnFast,2024,238.52,68,3.96,10.2,Completed,9011.24,29.5,4.3,53,Non-binary
+837,NextGenEd,2021,461.68,83,12.62,66.2,Completed,6870.48,131.27,3.1,59,Male
+838,BrainBoost,2024,213.08,63,4.7,97.6,Dropped,5136.8,132.02,4.2,46,Male
+839,LearnFast,2022,311.26,53,12.17,11.6,Dropped,7081.85,68.57,5.0,34,Prefer not to say
+840,NextGenEd,2022,334.52,97,11.55,57.7,In Progress,6567.49,72.22,4.2,21,Prefer not to say
+841,NextGenEd,2020,55.89,95,5.91,76.0,In Progress,6116.97,52.46,4.7,61,Non-binary
+842,SkillupInc,2020,348.59,76,6.24,82.0,Completed,1532.59,110.32,4.9,62,Non-binary
+843,NextGenEd,2022,130.12,78,12.3,44.3,Completed,6695.22,60.21,3.7,46,Prefer not to say
+844,SkillupInc,2022,482.48,96,8.0,24.4,Dropped,7920.28,47.49,4.3,21,Male
+845,EdTechPro,2022,116.9,77,11.5,9.0,In Progress,9946.73,70.51,4.6,27,Prefer not to say
+846,EdTechPro,2023,236.58,84,3.92,60.1,Dropped,1099.71,22.81,3.4,42,Male
+847,LearnFast,2024,88.41,57,13.08,48.0,Dropped,7571.56,114.52,3.2,48,Prefer not to say
+848,SkillupInc,2023,498.59,65,11.24,95.1,Dropped,6146.1,11.76,4.9,20,Female
+849,EdTechPro,2021,275.99,91,13.79,10.8,Completed,4906.47,100.23,4.3,64,Female
+850,EdTechPro,2023,317.92,85,3.72,70.1,Completed,2148.13,35.6,3.0,19,Male
+851,EdTechPro,2022,80.18,79,9.71,7.4,In Progress,4681.77,42.54,3.6,42,Male
+852,NextGenEd,2023,387.48,67,9.79,21.3,Completed,4189.39,98.99,4.5,23,Male
+853,SkillupInc,2020,144.46,51,6.59,48.1,Completed,3725.47,149.01,3.9,43,Non-binary
+854,EdTechPro,2022,454.12,98,7.96,48.2,Dropped,7577.92,118.88,4.1,25,Non-binary
+855,SkillupInc,2024,142.31,62,2.49,70.1,Completed,7306.53,41.62,4.4,52,Prefer not to say
+856,BrainBoost,2023,135.81,53,11.7,91.5,Dropped,6301.18,34.64,4.1,44,Non-binary
+857,BrainBoost,2022,66.45,75,9.14,65.7,In Progress,9447.98,131.27,3.9,42,Prefer not to say
+858,NextGenEd,2020,262.43,74,2.75,95.6,Completed,4148.69,72.19,4.4,35,Prefer not to say
+859,BrainBoost,2020,304.18,79,10.85,88.8,In Progress,3194.22,29.19,4.3,18,Prefer not to say
+860,LearnFast,2023,79.57,60,8.07,60.5,Completed,6903.13,130.71,4.1,56,Male
+861,SkillupInc,2022,398.99,56,2.45,84.2,Dropped,2789.33,124.25,3.4,20,Female
+862,EdTechPro,2024,253.98,80,14.6,66.0,Completed,3835.09,147.75,3.5,21,Non-binary
+863,LearnFast,2021,285.98,93,14.34,12.5,Dropped,3021.42,137.36,4.9,58,Prefer not to say
+864,LearnFast,2020,248.34,59,8.67,75.4,In Progress,1622.38,129.25,2.8,54,Female
+865,BrainBoost,2021,230.34,88,3.22,14.0,Dropped,8447.49,17.36,3.2,32,Prefer not to say
+866,SkillupInc,2024,301.84,62,11.81,61.4,Dropped,3290.86,24.62,3.7,25,Male
+867,EdTechPro,2023,119.86,80,8.4,71.8,In Progress,5257.25,89.66,4.6,55,Prefer not to say
+868,LearnFast,2020,131.87,56,5.93,11.3,In Progress,1389.84,84.41,2.9,36,Non-binary
+869,NextGenEd,2021,437.8,98,8.39,26.9,Dropped,7294.06,74.11,3.2,64,Female
+870,EdTechPro,2020,475.75,91,8.79,92.0,Completed,3975.05,65.55,2.7,43,Male
+871,BrainBoost,2021,217.99,91,9.32,63.5,Dropped,7702.63,70.37,4.3,56,Prefer not to say
+872,SkillupInc,2022,171.84,85,7.74,28.4,Dropped,4711.63,89.7,3.1,27,Non-binary
+873,NextGenEd,2022,339.8,69,9.87,70.6,Completed,2761.8,10.29,3.5,55,Non-binary
+874,EdTechPro,2023,233.93,53,13.94,61.7,Dropped,5618.58,46.5,3.6,31,Male
+875,EdTechPro,2024,61.42,56,6.71,52.6,Dropped,2174.54,82.56,4.7,58,Non-binary
+876,LearnFast,2020,120.27,50,11.43,97.7,In Progress,4964.85,111.11,3.5,36,Non-binary
+877,EdTechPro,2024,372.19,93,13.63,69.9,Completed,3855.75,34.38,2.9,47,Non-binary
+878,SkillupInc,2021,346.52,94,7.93,40.7,Completed,9207.64,86.56,3.8,22,Non-binary
+879,SkillupInc,2023,62.19,91,7.76,81.0,In Progress,1548.36,110.02,4.9,48,Prefer not to say
+880,EdTechPro,2022,149.89,96,9.83,89.0,Completed,7246.16,72.25,4.0,24,Male
+881,LearnFast,2022,153.98,62,9.69,16.9,Completed,2644.76,13.79,5.0,36,Female
+882,NextGenEd,2023,352.35,71,12.49,24.1,In Progress,3871.41,72.9,4.6,48,Female
+883,NextGenEd,2020,58.87,70,8.19,25.5,Dropped,4739.63,51.5,2.6,56,Non-binary
+884,LearnFast,2024,96.85,71,14.95,70.7,Dropped,9172.14,140.15,4.1,41,Prefer not to say
+885,BrainBoost,2021,409.96,77,2.77,62.3,Dropped,3183.2,27.45,3.2,51,Non-binary
+886,SkillupInc,2024,130.35,58,2.04,63.8,In Progress,1821.78,101.35,3.9,40,Non-binary
+887,BrainBoost,2022,343.74,75,10.32,94.4,In Progress,3868.21,17.38,3.2,62,Prefer not to say
+888,LearnFast,2023,157.18,58,5.88,78.7,Completed,1942.08,72.46,3.4,57,Male
+889,BrainBoost,2022,94.75,64,5.12,17.2,Dropped,2157.37,87.56,4.8,23,Female
+890,LearnFast,2022,159.43,59,6.05,38.0,In Progress,6164.66,51.71,3.0,55,Prefer not to say
+891,NextGenEd,2021,375.02,73,5.33,46.4,In Progress,1548.12,73.71,4.7,58,Female
+892,NextGenEd,2020,435.06,91,2.4,42.6,In Progress,1278.38,32.9,2.6,53,Prefer not to say
+893,BrainBoost,2020,423.6,57,14.63,68.6,Completed,7429.73,52.58,2.7,44,Prefer not to say
+894,BrainBoost,2021,228.73,73,4.87,89.7,In Progress,4254.82,96.95,4.6,28,Non-binary
+895,SkillupInc,2023,350.64,65,11.54,34.1,Dropped,2128.38,52.25,4.1,22,Male
+896,NextGenEd,2024,142.24,98,11.91,57.4,In Progress,3282.51,135.96,4.4,34,Female
+897,SkillupInc,2023,181.92,75,14.08,80.0,In Progress,6778.78,97.98,3.0,24,Male
+898,BrainBoost,2024,453.35,76,2.4,44.5,Completed,3479.83,71.41,3.8,44,Non-binary
+899,LearnFast,2020,55.85,86,13.34,21.0,Dropped,5450.69,15.43,4.3,64,Prefer not to say
+900,NextGenEd,2022,88.48,53,8.85,50.1,Dropped,2095.26,79.94,4.1,32,Female
+901,LearnFast,2022,143.55,99,10.22,10.2,Dropped,6292.84,117.07,3.7,63,Male
+902,SkillupInc,2023,61.94,73,10.38,94.5,In Progress,3844.7,47.18,4.9,30,Female
+903,SkillupInc,2021,131.65,68,12.66,12.1,Completed,6642.72,122.95,4.2,28,Female
+904,EdTechPro,2024,312.37,85,6.33,46.7,Dropped,8275.55,45.25,4.8,62,Female
+905,NextGenEd,2022,239.64,88,11.53,55.3,In Progress,6504.82,125.32,4.3,43,Male
+906,NextGenEd,2023,451.7,59,8.87,98.6,Completed,3661.73,21.94,4.3,39,Female
+907,SkillupInc,2021,417.85,74,12.31,20.8,Dropped,3301.69,131.27,2.7,45,Male
+908,LearnFast,2020,203.82,67,14.88,15.9,Completed,3946.79,79.89,3.4,41,Prefer not to say
+909,NextGenEd,2021,166.74,68,4.61,5.8,Completed,2481.58,51.52,4.6,46,Male
+910,SkillupInc,2020,220.86,85,14.93,19.8,In Progress,2630.55,47.12,3.1,26,Non-binary
+911,EdTechPro,2023,315.63,59,3.17,24.7,Completed,8116.22,70.48,2.8,59,Female
+912,BrainBoost,2021,170.63,82,2.03,64.9,In Progress,4462.59,149.87,3.3,21,Non-binary
+913,NextGenEd,2023,330.87,99,2.57,25.9,Dropped,4923.96,40.85,3.1,63,Non-binary
+914,BrainBoost,2020,234.24,54,6.44,6.9,Dropped,6346.45,24.45,4.8,35,Prefer not to say
+915,LearnFast,2022,298.42,96,10.23,83.5,Completed,6306.88,91.9,4.7,60,Prefer not to say
+916,EdTechPro,2022,246.26,98,2.9,39.7,Dropped,1606.39,78.4,3.7,33,Male
+917,NextGenEd,2020,182.51,84,2.07,38.6,In Progress,8483.87,83.39,2.7,50,Male
+918,BrainBoost,2024,476.8,93,14.18,33.7,In Progress,2595.94,103.37,4.3,46,Female
+919,BrainBoost,2024,393.62,83,12.69,97.7,In Progress,7507.64,47.4,4.1,56,Non-binary
+920,SkillupInc,2022,113.05,82,12.52,21.2,Completed,7954.04,137.49,4.9,27,Prefer not to say
+921,BrainBoost,2022,440.81,70,13.5,90.3,Completed,7434.1,70.99,3.9,26,Prefer not to say
+922,LearnFast,2021,269.34,66,11.1,78.8,Completed,6210.8,28.07,3.3,48,Female
+923,BrainBoost,2021,452.55,71,3.36,12.3,In Progress,1131.48,113.92,3.8,45,Prefer not to say
+924,LearnFast,2022,409.93,97,7.19,98.7,In Progress,4243.38,100.03,4.9,20,Non-binary
+925,LearnFast,2024,241.35,86,11.4,30.8,In Progress,6443.55,54.2,4.2,31,Non-binary
+926,SkillupInc,2021,60.11,64,5.64,14.4,In Progress,4487.06,97.01,4.2,42,Female
+927,EdTechPro,2020,170.9,84,10.94,83.8,Completed,8771.32,40.78,3.1,32,Non-binary
+928,LearnFast,2021,293.74,77,2.32,72.1,Completed,3779.22,72.28,4.4,19,Male
+929,BrainBoost,2021,335.07,56,5.98,63.6,Completed,3641.81,135.92,4.4,41,Non-binary
+930,BrainBoost,2021,166.05,81,9.14,19.8,Completed,3393.98,28.69,3.3,31,Male
+931,LearnFast,2023,112.71,60,10.22,50.5,In Progress,3995.03,64.14,3.7,24,Prefer not to say
+932,BrainBoost,2020,425.72,59,9.5,79.2,In Progress,6016.64,124.96,3.2,53,Male
+933,NextGenEd,2022,492.98,58,11.07,33.8,Dropped,7363.14,145.73,3.1,41,Female
+934,SkillupInc,2024,286.56,63,2.08,34.6,Dropped,6963.11,73.55,2.6,44,Female
+935,BrainBoost,2024,127.26,62,3.31,5.3,Dropped,8269.46,80.98,3.2,54,Female
+936,SkillupInc,2022,172.54,74,13.3,21.6,In Progress,8973.23,90.1,3.9,55,Female
+937,LearnFast,2023,58.28,51,10.86,88.2,Completed,8344.71,140.53,2.5,47,Female
+938,LearnFast,2024,461.43,84,3.47,47.0,Completed,1170.51,130.15,3.2,44,Non-binary
+939,LearnFast,2021,102.99,56,12.95,98.5,Completed,7623.26,33.88,4.7,56,Prefer not to say
+940,SkillupInc,2024,309.43,70,5.15,42.6,In Progress,2875.6,71.15,4.0,32,Male
+941,BrainBoost,2020,173.32,67,8.22,72.9,Dropped,2196.35,74.96,4.0,43,Male
+942,NextGenEd,2020,299.38,52,3.89,31.8,Completed,6746.4,120.47,3.5,18,Prefer not to say
+943,SkillupInc,2022,343.14,91,11.23,39.6,Dropped,3877.69,94.41,4.2,21,Female
+944,NextGenEd,2023,423.38,88,10.67,23.1,Dropped,1514.05,101.59,3.0,46,Female
+945,BrainBoost,2023,142.89,90,4.74,38.0,In Progress,2238.67,149.75,4.5,18,Male
+946,BrainBoost,2024,54.95,98,13.22,57.0,In Progress,1008.36,20.49,2.8,60,Female
+947,SkillupInc,2023,111.6,60,7.22,99.2,Completed,9129.01,41.22,4.1,63,Non-binary
+948,EdTechPro,2023,455.01,88,5.8,68.1,In Progress,1221.56,67.11,3.4,39,Non-binary
+949,NextGenEd,2024,443.25,73,3.98,23.9,In Progress,2885.1,58.69,4.4,28,Non-binary
+950,LearnFast,2020,318.84,95,5.46,9.3,In Progress,4746.37,13.03,3.9,27,Prefer not to say
+951,NextGenEd,2021,320.23,68,2.29,17.0,Completed,4209.14,22.85,3.6,34,Prefer not to say
+952,BrainBoost,2022,349.27,53,9.58,58.4,Dropped,9205.53,105.33,2.9,53,Non-binary
+953,BrainBoost,2020,128.92,75,12.95,77.7,Dropped,1362.6,133.11,4.1,64,Prefer not to say
+954,SkillupInc,2023,461.49,87,9.14,94.3,Completed,5609.93,81.99,4.9,43,Non-binary
+955,EdTechPro,2023,238.45,91,4.85,6.5,Dropped,7124.32,85.49,4.6,38,Female
+956,LearnFast,2024,222.41,81,2.44,54.7,Dropped,9385.28,45.71,2.7,30,Prefer not to say
+957,NextGenEd,2022,283.51,88,4.79,49.7,Completed,6583.34,117.5,3.4,26,Non-binary
+958,EdTechPro,2021,71.13,94,7.41,67.3,Dropped,8233.8,115.25,4.8,28,Prefer not to say
+959,LearnFast,2024,124.83,95,11.87,58.2,In Progress,1753.52,92.37,3.8,28,Male
+960,BrainBoost,2024,382.12,85,4.44,70.3,Completed,4473.46,39.77,4.2,23,Male
+961,BrainBoost,2021,87.26,89,11.36,67.5,Completed,4365.52,23.58,4.8,18,Non-binary
+962,SkillupInc,2021,321.42,86,13.27,16.1,In Progress,8976.59,18.99,4.7,23,Non-binary
+963,SkillupInc,2023,160.41,82,7.9,81.0,In Progress,2362.34,92.98,3.8,30,Non-binary
+964,NextGenEd,2024,225.18,85,12.68,16.7,In Progress,2366.98,125.5,3.6,39,Male
+965,EdTechPro,2020,179.91,52,9.21,71.4,In Progress,3957.02,130.17,3.3,48,Prefer not to say
+966,EdTechPro,2020,210.05,58,10.28,44.5,Completed,1490.19,74.91,4.3,39,Male
+967,LearnFast,2024,373.57,57,8.84,53.8,Completed,2642.12,119.8,3.2,54,Non-binary
+968,NextGenEd,2021,183.7,82,8.02,90.8,Completed,9686.89,142.56,3.1,64,Non-binary
+969,SkillupInc,2022,304.88,55,5.05,89.5,In Progress,4853.66,48.52,3.4,44,Non-binary
+970,NextGenEd,2021,264.22,90,5.94,82.7,In Progress,6688.17,65.71,2.9,31,Non-binary
+971,BrainBoost,2021,348.65,88,5.77,53.5,In Progress,7535.0,140.41,4.2,64,Non-binary
+972,SkillupInc,2022,471.57,53,9.32,74.9,In Progress,4302.65,57.35,4.0,22,Non-binary
+973,EdTechPro,2021,379.66,62,3.56,53.7,In Progress,2325.04,137.94,3.7,53,Female
+974,SkillupInc,2022,146.72,98,13.92,87.6,Completed,2859.23,147.35,3.5,49,Female
+975,BrainBoost,2024,64.03,51,11.37,43.3,In Progress,3819.4,102.65,4.8,51,Female
+976,SkillupInc,2022,168.02,54,7.22,97.2,In Progress,6724.62,124.36,2.6,24,Male
+977,EdTechPro,2020,317.79,93,4.06,93.6,Completed,4584.52,114.94,4.4,59,Prefer not to say
+978,BrainBoost,2022,73.14,76,13.47,75.5,Dropped,1061.33,107.93,4.8,27,Non-binary
+979,LearnFast,2021,273.36,81,12.71,31.5,Dropped,5710.66,52.97,3.6,34,Female
+980,NextGenEd,2024,318.58,70,11.38,17.5,In Progress,9293.62,17.99,3.9,47,Male
+981,LearnFast,2022,200.41,57,5.53,86.2,Dropped,8308.7,58.03,4.9,38,Prefer not to say
+982,BrainBoost,2021,396.91,87,7.23,20.7,Dropped,8426.9,103.37,3.0,30,Non-binary
+983,BrainBoost,2022,97.97,57,3.34,86.2,Completed,8155.52,24.35,3.8,18,Non-binary
+984,BrainBoost,2024,83.81,99,4.46,51.6,In Progress,3913.58,11.67,3.7,18,Prefer not to say
+985,EdTechPro,2024,377.68,52,12.18,43.6,Completed,7886.74,29.56,3.1,64,Prefer not to say
+986,BrainBoost,2020,272.97,93,11.3,90.8,Completed,2288.45,110.2,4.5,50,Prefer not to say
+987,NextGenEd,2024,359.78,52,9.72,62.4,In Progress,6919.45,146.19,4.7,55,Male
+988,EdTechPro,2021,245.67,71,13.64,59.8,Completed,6774.12,147.63,4.5,42,Female
+989,BrainBoost,2024,160.88,55,9.58,58.1,In Progress,1230.13,79.16,3.0,43,Non-binary
+990,EdTechPro,2024,418.6,51,8.07,40.3,In Progress,8091.73,131.71,2.7,30,Female
+991,NextGenEd,2021,409.74,72,6.42,79.6,Dropped,9129.23,113.16,4.0,45,Prefer not to say
+992,NextGenEd,2021,362.61,93,14.23,29.0,In Progress,3406.74,80.15,2.6,50,Non-binary
+993,EdTechPro,2024,172.47,51,3.08,94.2,In Progress,8311.52,90.19,4.2,54,Non-binary
+994,SkillupInc,2024,315.6,87,14.1,89.9,In Progress,1741.65,29.21,3.8,58,Female
+995,LearnFast,2022,212.44,66,12.75,37.1,In Progress,6399.71,141.27,4.2,47,Female
+996,BrainBoost,2024,91.21,84,3.69,74.3,In Progress,5370.82,59.27,4.0,25,Non-binary
+997,LearnFast,2020,462.79,83,9.34,59.5,Dropped,5913.31,72.46,3.6,64,Male
+998,NextGenEd,2020,111.57,72,13.27,37.1,Dropped,9335.85,104.03,3.0,18,Prefer not to say
+999,LearnFast,2020,477.61,79,9.43,98.9,Completed,8841.84,56.75,3.3,29,Female
+1000,SkillupInc,2020,250.7,57,13.79,7.4,In Progress,8065.75,45.6,3.8,22,Non-binary
